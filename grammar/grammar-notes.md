@@ -1,0 +1,150 @@
+# Mandarin Grammar Notes — Lessons 1–7
+
+## 1. 我想 + verb — expressing a desire
+我想学习中文。  
+Wǒ xiǎng xuéxí Zhōngwén.  
+I want to study Chinese.
+
+Place the action after 想.
+
+## 2. 通过 + method + 来 + action — expressing a method
+我想通过每天写日记来学习中文。  
+Wǒ xiǎng tōngguò měitiān xiě rìjì lái xuéxí Zhōngwén.  
+I want to learn Chinese by writing a diary every day.
+
+通过 introduces the means; 来 links that means to the intended action. Here 来 is not the literal verb “come”.
+
+More examples:
+- 我想通过阅读来学习中文。— I want to learn Chinese through reading.
+- 我想通过练习来提高口语。— I want to improve my speaking through practice.
+- 我想通过写日记来表达自己的想法。— I want to express my thoughts through journaling.
+
+## 3. Time expressions
+Time expressions commonly appear before the verb/action.
+- 我每天写日记。— I write a diary every day.
+- 我今天学习中文。— I study Chinese today.
+- 我早上起床。— I get up in the morning.
+
+## 4. 因为……所以…… — because… therefore…
+因为我想学习中文，所以我每天写日记。  
+Yīnwèi wǒ xiǎng xuéxí Zhōngwén, suǒyǐ wǒ měitiān xiě rìjì.  
+Because I want to learn Chinese, I write a diary every day.
+
+因为 (because) and 所以 (so/therefore) make the cause-and-result relationship explicit.
+
+Another example:
+- 因为我喜欢中文，所以我想继续学习。— Because I like Chinese, I want to continue learning.
+
+## 5. 因为-clause placement and intended meaning
+Two valid patterns:
+- 因为 A，所以 B。— Because A, therefore B.
+- B，因为 A。— B because A.
+
+The learner was asked to translate “I like learning Chinese because I want to improve.”
+- Learner attempt: 因为我想进步，所以我喜欢学习中文。
+- This is grammatical, but it says: “Because I want to improve, I like learning Chinese.”
+- More direct translation: 我喜欢学习中文，因为我想进步。  
+  Wǒ xǐhuān xuéxí Zhōngwén, yīnwèi wǒ xiǎng jìnbù.  
+  I like learning Chinese because I want to improve.
+
+Lesson: grammar can be correct while the causal emphasis differs from the source meaning.
+
+## 6. 说好中文 — speaking Chinese well
+- 说中文 = speak Chinese.
+- 说好中文 = speak Chinese well.
+
+我每天练习中文，因为我想说好中文。  
+Wǒ měitiān liànxí Zhōngwén, yīnwèi wǒ xiǎng shuō hǎo Zhōngwén.  
+I practise Chinese every day because I want to speak Chinese well.
+
+The learner's structure and vocabulary were correct. The pinyin should be segmented as shuō hǎo, not written as one unseparated “shuohao”.
+
+## 7. 虽然……但是…… — although… but…
+虽然中文很难，但是我很享受学习中文。  
+Suīrán Zhōngwén hěn nán, dànshì wǒ hěn xiǎngshòu xuéxí Zhōngwén.  
+Although Chinese is difficult, I really enjoy learning Chinese.
+
+A more idiomatic version for “I enjoy the process of learning Chinese” is:
+虽然中文很难，但是我很享受学习中文的过程。  
+Suīrán Zhōngwén hěn nán, dànshì wǒ hěn xiǎngshòu xuéxí Zhōngwén de guòchéng.  
+Although Chinese is difficult, I really enjoy the process of learning Chinese.
+
+虽然 introduces the concession (“although”); 但是 introduces the contrasting main clause (“but/however”).
+
+## 8. 很 before descriptions
+很 (hěn) means “very”, but before adjectives it can also function as a natural linking/intensifying word and does not always carry strong “very” emphasis.
+- 中文很难。— Chinese is difficult.
+- 我今天很忙。— I'm busy today.
+- 我今天很累。— I'm tired today.
+
+## 9. 了 — initial exposure, not yet mastered
+了 (le) is a particle with several functions. One common use marks a completed action or a change of state. It is not a general marker that can simply be attached to every English past-tense verb.
+
+The learner tried to express “Although Chinese is difficult, I enjoy learning it” as:
+虽然中文很难，但是我享受了学习。
+This did not express the intended ongoing/general enjoyment naturally. 了 is not a universal past-tense ending.
+
+A better expression:
+- 虽然中文很难，但是我很享受学习中文。
+- More idiomatic: 虽然中文很难，但是我很享受学习中文的过程。
+
+The learner should receive a dedicated explanation of 了 before being expected to use its different functions.
+
+## 10. 进步 versus 提高
+- 进步 (jìnbù): to make progress / progress.
+- 提高 (tígāo): to raise or improve a level/standard.
+
+Examples:
+- 我想进步。— I want to make progress.
+- 我想提高我的中文水平。— I want to improve my Chinese proficiency.
+- 我每天都在进步。— I'm making progress every day.
+
+提高 is a natural collocation with 中文水平 (Chinese proficiency/level).
+
+## 11. 还 — still
+虽然我每天练习，但是我还想提高我的中文水平。  
+Suīrán wǒ měitiān liànxí, dànshì wǒ hái xiǎng tígāo wǒ de Zhōngwén shuǐpíng.  
+Although I practise every day, I still want to improve my Chinese proficiency.
+
+还 appears before 想 in this sentence.
+
+## 12. 都 — all / every, with emphasis
+In 我每天都学习, 都 follows the time phrase 每天 and adds inclusive emphasis: “I study every single day.”
+- 我每天写日记。— I write a diary every day.
+- 我每天都写日记。— I write a diary every single day.
+
+The learner correctly answered a quiz identifying this emphatic meaning.
+
+## 13. 在 + verb — ongoing action in this construction
+在 (zài) can mean “at/in” for location. Before a verb, it can mark an action in progress.
+- 我在学习中文。— I am studying Chinese.
+- 我在练习。— I am practising.
+- 我每天都在进步。— I am making progress every day.
+
+The learner correctly answered a quiz identifying the ongoing-action function in 我在学习.
+
+## 14. Subject + time + action — everyday narration
+A useful beginner pattern:
+Subject + time expression + action
+- 我今天学习中文。— I study Chinese today.
+- 我早上起床。— I get up in the morning.
+- 我下午上课。— I attend class in the afternoon.
+
+Time expressions can also be placed at the beginning for emphasis/context:
+- 今天我早上起床。— Today, I got up in the morning.
+
+## 15. Everyday contrast: 但是 and sentence flow
+但是 means “but/however”. Avoid an unnecessary pause that separates the time phrase from its clause.
+
+Learner's first attempt:
+wo jintian hen mang, danshi wanshang, wo xiang xuexi zhongwen
+
+Intended sentence:
+我今天很忙，但是晚上，我想学习中文。
+
+More natural and explicit:
+我今天很忙，但是我今晚想学习中文。  
+Wǒ jīntiān hěn máng, dànshì wǒ jīnwǎn xiǎng xuéxí Zhōngwén.  
+I'm busy today, but I want to study Chinese tonight.
+
+今晚 means tonight specifically; 晚上 means evening/night generally.
