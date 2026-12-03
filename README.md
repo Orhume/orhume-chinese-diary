@@ -1,0 +1,48 @@
+# Rume's Chinese Learning Diary
+
+A chronological, practical record of my Mandarin learning. This repository preserves lessons, vocabulary, grammar explanations, example sentences, reading practice, corrections, assessments, and reflections.
+
+## Learning approach
+
+The core learning cycle is:
+
+1. Write or describe something from everyday life.
+2. Attempt it in Mandarin before consulting a translator.
+3. Compare with a natural translation and understand every word and structure.
+4. Record new vocabulary, grammar, examples, and corrections.
+5. Reuse the structures in a fresh sentence or diary entry.
+6. Review older material through recall, reading, listening, and speaking.
+
+The aim is usable Mandarin, not memorising disconnected word lists.
+
+## Repository map
+
+- [Learning roadmap](progress/learning-roadmap.md)
+- [Revision tracker](progress/revision-tracker.md)
+- [Vocabulary index](vocabulary/vocabulary-index.md)
+- [Grammar notes](grammar/grammar-notes.md)
+- [Example sentence library](sentences/example-library.md)
+- [Reading practice](reading/reading-practice.md)
+- [Listening and speaking log](listening-speaking/practice-log.md)
+- [Weekly reviews](reviews/weekly-reviews.md)
+- [2026 learning journal](journal/2026/)
+
+## Lesson archive
+
+- [Lessons 1–6: Foundations, reasons, preferences, speaking, contrast, and progress](journal/2026/2026-12-02-lessons-1-to-6.md)
+- [Lesson 7: Everyday Mandarin and talking about your day](journal/2026/2026-12-03-lesson-7.md)
+
+## Documentation principles
+
+- Preserve the learner's original attempts as well as corrected versions.
+- Explain new vocabulary and grammar before expecting the learner to use them.
+- Include Hanzi, tone-marked pinyin, and English meaning.
+- Distinguish grammatical correctness from naturalness and intended meaning.
+- Do not silently remove mistakes: corrections are part of the learning record.
+- Add every new lesson to the journal and update the indexes and trackers.
+
+## Current checkpoint
+
+The learner has completed the first six foundation lessons and begun Lesson 7 on everyday routines and narrating a day. The latest completed assessment in Lesson 6 was 3/3. Lesson 7's first translation attempt was structurally sound, with a small improvement to time-expression placement and sentence punctuation.
+
+This is a learning archive, not a product specification.
