@@ -217,3 +217,39 @@ I'm busy today, but I want to study Chinese tonight.
 ### Measure word 个
 - 这个视频 = this video; 这 + 个 + noun.
 - 个 is a general measure word used with 视频 in this expression.
+
+
+## 17. 让人…… and 又……又…… (Lesson 8 quick review)
+
+### 让 + person + description/action
+A causative construction meaning “make/cause someone to feel/do something”.
+- 让人很累 — make people very tired.
+- 这件事让人很累。— This matter makes people tired.
+- 今天让人很累。— Today is exhausting / Today makes people tired.
+
+### 压力大
+压力 (pressure/stress) + 大 (big) literally means “big pressure”; idiomatically, high pressure / a lot of stress. Mandarin commonly uses 大/小 for intensity or amount.
+
+### 又……又……
+Connects two qualities that apply at the same time: both…and…
+- 又忙又累 — both busy and tired.
+- 又贵又不好吃 — both expensive and not tasty.
+
+### 真是 and 啊
+- 真 (really/truly) + 是 (to be) forms the emphatic conversational expression 真是 (“really is / what a…”).
+- 啊 is a sentence-final particle that can add emotion, emphasis, surprise, frustration, or conversational warmth.
+
+Learner sentence:
+今天真是让人压力大又累啊！
+Jīntiān zhēn shì ràng rén yālì dà yòu lèi a!
+Today really is stressful and exhausting!
+
+A slightly clearer expanded alternative:
+今天真是让人觉得压力大又累啊！
+Jīntiān zhēn shì ràng rén juéde yālì dà yòu lèi a!
+Today really makes you feel stressed and exhausted!
+
+Contrast:
+- 今天很累 — Today is tiring / I'm tired today; direct description.
+- 今天让人很累 — Today makes people tired; highlights the effect.
+- 今天真是让人压力大又累啊 — emphatic, expressive, conversational complaint.
