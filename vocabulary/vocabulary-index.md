@@ -88,3 +88,63 @@ This index gathers vocabulary taught through Lesson 7. See daily-life vocabulary
 - 晚上 is evening/night generally; 今晚 specifically means tonight.
 - 起床 is getting out of bed; 睡觉 is sleeping/going to bed.
 - 上课 means attending class; 学习 means learning/studying more generally.
+
+
+## Lesson 8 additions
+| Hanzi | Pinyin | Meaning |
+|---|---|---|
+| 学到 | xué dào | learn/acquire successfully; obtain as a result of learning |
+| 很多 | hěn duō | many; a lot of |
+| 新 | xīn | new |
+| 词语 | cíyǔ | word; expression; vocabulary item |
+| 也 | yě | also |
+| 有 | yǒu | have; there is/are |
+| 一些 | yìxiē | some |
+| 句子 | jùzi | sentence |
+| 让 | ràng | let; have; ask someone to do something |
+| 给 | gěi | to/for; can mark a recipient |
+| 解释 | jiěshì | explain |
+| 一下 | yíxià | softening particle/brief instance marker |
+| 语法 | yǔfǎ | grammar |
+| 结构 | jiégòu | structure |
+| 等 | děng | wait; in 等……以后, when/once |
+| 把 | bǎ | object-disposal construction marker |
+| 这些 | zhèxiē | these |
+| 出来 | chūlái | out; result complement indicating production/emergence |
+| 完 | wán | finish; result complement |
+| 从 | cóng | from |
+| 头 | tóu | head; beginning in 从头到尾 |
+| 到 | dào | arrive; to; result complement in 学到 |
+| 尾 | wěi | tail; end in 从头到尾 |
+| 带 | dài | lead; guide; take along |
+| 分析 | fēnxī | analyse |
+| 里 | lǐ | inside; in |
+| 之前 | zhīqián | before; prior to |
+| 每 | měi | every; each |
+| 话 | huà | speech; words; sentence in 一句话 |
+| 觉得 | juéde | think; feel; have the impression |
+| 认为 | rènwéi | consider; believe |
+| 这 | zhè | this |
+| 个 | gè | general measure word |
+| 就 | jiù | then; precisely/exactly, depending on context |
+| 是 | shì | to be |
+| 课 | kè | lesson; class |
+| 真 | zhēn | really; truly |
+| 今天晚上 | jīntiān wǎnshang | tonight; this evening |
+| 不太 | bú tài | not very; not particularly |
+| 明白 | míngbai | understand; clear |
+| 第三 | dì-sān | third |
+| 第四 | dì-sì | fourth |
+| 部分 | bùfen | part; section |
+| 请 | qǐng | please |
+| 所有 | suǒyǒu | all |
+| 内容 | nèiróng | content |
+| 记录 | jìlù | record; document |
+| 下来 | xiàlái | down; in 记录下来, record and preserve |
+| 明天 | míngtiān | tomorrow |
+| 继续 | jìxù | continue |
+| 然后 | ránhòu | then; afterwards |
+| 再 | zài | then/again; in this context, afterwards |
+| 完成 | wánchéng | complete; finish |
+| 原本 | yuánběn | originally; as initially planned |
+| 计划 | jìhuà | plan; to plan |
