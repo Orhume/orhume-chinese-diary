@@ -88,3 +88,11 @@ Note: Sentence 28 contains 了 and is included as an example of a completed meal
 35. 今天我真的很喜欢我们的中文课，可是今天晚上我不太明白第三和第四部分。 — Today I really enjoyed our Chinese lesson, but tonight I don't quite understand parts three and four.
 36. 所以，请把我们今天学的所有内容都记录下来。 — So please document everything we learned today.
 37. 明天我们从第三和第四部分继续，然后再完成今天原本计划学习的内容。 — Tomorrow we'll continue from parts three and four, then complete what we originally planned to study today.
+
+
+## Quick review — 4 December 2026
+38. 今天真是让人压力大又累啊！ — Today really is stressful and exhausting!
+39. 今天真是让人觉得压力大又累啊！ — Today really makes you feel stressed and exhausted!
+40. 这件事让人很累。 — This matter makes people very tired.
+41. 又忙又累。 — Both busy and tired.
+42. 又贵又不好吃。 — Both expensive and not tasty.
