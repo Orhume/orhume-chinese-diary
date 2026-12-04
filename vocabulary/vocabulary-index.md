@@ -148,3 +148,18 @@ This index gathers vocabulary taught through Lesson 7. See daily-life vocabulary
 | 完成 | wánchéng | complete; finish |
 | 原本 | yuánběn | originally; as initially planned |
 | 计划 | jìhuà | plan; to plan |
+
+
+## Quick review additions — 4 December 2026
+| Hanzi | Pinyin | Meaning |
+|---|---|---|
+| 真 | zhēn | really; truly |
+| 是 | shì | to be; in 真是, helps form an emphatic expression |
+| 让 | ràng | make; cause; let |
+| 人 | rén | person; people |
+| 压力 | yālì | pressure; stress |
+| 大 | dà | big; with 压力, high/great |
+| 又 | yòu | in 又……又……, both…and… |
+| 累 | lèi | tired; tiring |
+| 啊 | a | sentence-final particle expressing emotion/emphasis |
+| 觉得 | juéde | think; feel; have the impression |
