@@ -76,3 +76,15 @@ Each entry includes Hanzi, pinyin, and meaning. Learner attempts and corrections
 30. 今天很忙，但是我很开心。 — Today was busy, but I'm happy.
 
 Note: Sentence 28 contains 了 and is included as an example of a completed meal/action in the reading sample. The full range of 了 still requires dedicated teaching.
+
+
+## Explaining learning plans and requests (Lesson 8)
+31. 我学到了很多新词语。 — I learned a lot of new vocabulary.
+32. 也有一些句子想让你给我解释一下语法结构。 — There are also some sentences whose grammatical structures I want you to explain to me.
+33. 等我把这些句子写出来以后，我想让你从头到尾带我分析视频里八分四十秒之前的每一句话。 — After I write these sentences out, I want you to guide me through analysing every sentence in the video up to 8:40.
+34. 今天我觉得这个视频就是我的中文课！ — Today, I feel this video is exactly my Chinese lesson!
+
+## Learner's end-of-session message (natural version)
+35. 今天我真的很喜欢我们的中文课，可是今天晚上我不太明白第三和第四部分。 — Today I really enjoyed our Chinese lesson, but tonight I don't quite understand parts three and four.
+36. 所以，请把我们今天学的所有内容都记录下来。 — So please document everything we learned today.
+37. 明天我们从第三和第四部分继续，然后再完成今天原本计划学习的内容。 — Tomorrow we'll continue from parts three and four, then complete what we originally planned to study today.
