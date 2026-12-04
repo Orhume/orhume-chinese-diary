@@ -27,3 +27,4 @@
   3. 进步 — to make progress.
 
 Update this table after each lesson. Use “Practised” only when the learner has actually produced or recalled the item.
+undefined
