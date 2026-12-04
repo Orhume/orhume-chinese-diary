@@ -148,3 +148,72 @@ Wǒ jīntiān hěn máng, dànshì wǒ jīnwǎn xiǎng xuéxí Zhōngwén.
 I'm busy today, but I want to study Chinese tonight.
 
 今晚 means tonight specifically; 晚上 means evening/night generally.
+
+
+## 16. Learning to explain a sentence in depth (Lesson 8)
+
+### 学到 versus 学习
+- 学习中文 = study/learn Chinese; focuses on the activity.
+- 学到 = acquire/learn successfully; 到 functions as a result complement.
+- 我学到了很多新词语。— I learned/acquired a lot of new vocabulary.
+- 了 in this example marks the learning event as having taken place; it is not a universal past-tense ending.
+
+### 也有 + noun
+- 也 = also; 有 = have/there is/there are.
+- 也有一些句子 = there are also some sentences / I also have some sentences.
+
+### 想让 + person + action
+- 想 = want; 让 = let/have/ask; person = who performs the action.
+- 我想让你解释。— I want you to explain.
+- 我想让你帮助我。— I want you to help me.
+- 我想你 means “I miss you”; 我想让你… means “I want you to…”.
+
+### 给 + recipient + verb
+- 给我解释 = explain to me; 给 marks the recipient/beneficiary.
+- 解释这个结构 = explain this structure.
+- 给我解释这个结构 = explain this structure to me.
+
+### 一下
+一下 softens an action/request or presents it as a brief/single instance. It does not necessarily mean the explanation itself must be short.
+- 解释一下 = explain it / give it an explanation (softer than a bare command).
+
+### 等……以后
+- 等 + event + 以后 = after/once an event happens.
+- 等我写完以后，我们再学习。— After I finish writing, we'll study again.
+- Contrast 如果 (if): 等我写完以后 is temporal sequencing; 如果我写完了 is a condition.
+
+### 把 + object + verb + result
+- 把 places the object before the verb and focuses on what is done to it.
+- 我把这些句子写出来。— I write these sentences out.
+- 写出来 focuses on producing the written result; 写完 focuses on finishing the writing.
+- 我把作业写完了。— I finished writing the assignment.
+
+### 从头到尾
+- 从 = from; 头 = head/beginning; 到 = to; 尾 = tail/end.
+- 从头到尾 = from beginning to end.
+- Alternative: 从开始到结束 = from the beginning to the end.
+- Learner needs to revisit this structure with simpler examples next session.
+
+### 带我分析
+- 带 = lead/guide; 我 = me; 分析 = analyse.
+- 带我分析 = guide me through analysing something.
+- Contrast 教我分析 = teach me how to analyse; 带我分析 stresses guided, collaborative practice.
+- Learner needs to revisit this distinction next session.
+
+### Modifying phrase + 的 + noun
+- 的 links a descriptive phrase to the noun it modifies.
+- 视频里的句子 = the sentences in the video.
+- 八点以前的课 = the class before eight o'clock.
+- 每一句话 = every individual sentence; 所有句子 = all the sentences collectively.
+
+### 觉得 versus 认为
+- 觉得 = think/feel/have the impression; conversational and natural for personal impressions.
+- 认为 = consider/believe; often more formal or analytical.
+
+### 就是 versus 是
+- 是 identifies something: 这个视频是我的中文课。
+- 就是 adds emphasis, “exactly/precisely”: 这个视频就是我的中文课！
+
+### Measure word 个
+- 这个视频 = this video; 这 + 个 + noun.
+- 个 is a general measure word used with 视频 in this expression.
