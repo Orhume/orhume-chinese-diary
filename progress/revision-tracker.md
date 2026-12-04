@@ -40,3 +40,8 @@ Update this table after each lesson. Use “Practised” only when the learner h
 | 就是 versus 是 | Lesson 8 | Introduced | Practise emphatic identification |
 | 每一句话 versus 所有句子 | Lesson 8 | Introduced | Review individual versus collective emphasis |
 
+
+| 让 + person + description/action | Lesson 8 quick review | Introduced | Recognise the causative meaning in 让人 |
+| 又……又…… | Lesson 8 quick review | Introduced | Make an original sentence linking two qualities |
+| 真是 and 啊 | Lesson 8 quick review | Introduced | Notice emphasis and emotional tone |
+| 压力大 | Lesson 8 quick review | Introduced | Reuse in a sentence about school/work |
