@@ -27,4 +27,16 @@
   3. 进步 — to make progress.
 
 Update this table after each lesson. Use “Practised” only when the learner has actually produced or recalled the item.
-undefined
+
+| Lesson 8 sentence analysis | 4 Dec 2026 | Partially understood | Revisit 从头到尾 and 带我分析 first; then finish remaining analysis and selected video sentences |
+| 学到 versus 学习 | Lesson 8 | Introduced | Explain result complement 到 and compare with 学习 |
+| 想让 + person + action | Lesson 8 | Introduced | Produce an original request |
+| 给 + recipient + verb; 一下 | Lesson 8 | Introduced | Practise 给我解释 and softening with 一下 |
+| 等……以后 | Lesson 8 | Introduced | Contrast temporal sequencing with 如果 |
+| 把 + object + verb + result | Lesson 8 | Introduced | Practise 把……写出来 versus 把……写完 |
+| 从头到尾 | Lesson 8 | Needs review | Revisit next session; learner did not understand fully |
+| 带我分析 | Lesson 8 | Needs review | Contrast with 教我分析 next session |
+| 觉得 versus 认为 | Lesson 8 | Introduced | Compare conversational and formal opinion |
+| 就是 versus 是 | Lesson 8 | Introduced | Practise emphatic identification |
+| 每一句话 versus 所有句子 | Lesson 8 | Introduced | Review individual versus collective emphasis |
+
