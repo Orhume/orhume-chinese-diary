@@ -1,226 +1,255 @@
-# Cumulative Vocabulary Index
+# Cumulative Mandarin Vocabulary Index
+All vocabulary learned so far, grouped by grammatical class rather than by lesson. A word can belong to different classes depending on how it is used; notes flag important context-dependent cases. Multi-word expressions are listed separately from their component words where useful.
 
-This index gathers vocabulary taught through Lesson 7. See daily-life vocabulary in daily-life.md for the Lesson 7 set.
+## 1. Nouns and noun phrases
 
-## Learning and communication
 | Hanzi | Pinyin | Meaning |
 |---|---|---|
-| 我 | wǒ | I / me |
-| 想 | xiǎng | want; would like |
-| 通过 | tōngguò | by means of; through |
-| 每天 | měitiān | every day |
-| 写 | xiě | to write |
 | 日记 | rìjì | diary |
-| 来 | lái | come; in 通过……来……, links method to action |
-| 学习 | xuéxí | to learn / study |
 | 中文 | Zhōngwén | Chinese language |
 | 口语 | kǒuyǔ | spoken language; speaking skills |
 | 阅读 | yuèdú | reading |
-| 表达 | biǎodá | to express |
-| 自己 | zìjǐ | oneself |
-| 的 | de | structural particle; links modifier and noun |
 | 想法 | xiǎngfǎ | thought; idea |
-| 提高 | tígāo | to raise; improve a level |
-| 练习 | liànxí | to practise; practice |
-| 说 | shuō | to speak; say |
-| 好 | hǎo | good; well in 说好 |
-| 说好中文 | shuō hǎo Zhōngwén | speak Chinese well |
-
-## Reasons, preferences, and progress
-| Hanzi | Pinyin | Meaning |
-|---|---|---|
-| 因为 | yīnwèi | because |
-| 所以 | suǒyǐ | so; therefore |
-| 喜欢 | xǐhuān | to like |
-| 继续 | jìxù | to continue |
-| 进步 | jìnbù | progress; to make progress |
-| 还 | hái | still; also, depending on context |
 | 水平 | shuǐpíng | level; standard |
 | 中文水平 | Zhōngwén shuǐpíng | Chinese proficiency / level |
-| 都 | dōu | all; in 我每天都…, adds inclusive emphasis |
-| 在 | zài | at/in; before a verb can mark an ongoing action |
-
-## Description and contrast
-| Hanzi | Pinyin | Meaning |
-|---|---|---|
-| 虽然 | suīrán | although |
-| 但是 | dànshì | but; however |
-| 难 | nán | difficult |
-| 享受 | xiǎngshòu | to enjoy |
-| 很 | hěn | very; often a natural adjective linker/intensifier |
-| 了 | le | particle with several uses, including completed action or change of state |
-
-
-
-## 5 December 2026 — Diary Entry 1
-| Hanzi | Pinyin | Meaning |
-|---|---|---|
-| 哟 | yō | yo; hey (informal interjection) |
-| 昨晚 | zuówǎn | last night |
-| 不寻常 | bù xúncháng | unusual; not ordinary |
-| 原本 | yuánběn | originally; initially |
-| 抱期望 | bào qīwàng | hold expectations |
-| 期望 | qīwàng | expectation; to expect |
-| 起初 | qǐchū | initially; at first |
-| 当……时 | dāng…shí | when…; at the time that… |
-| 那 | nà | that; those |
-| 两 | liǎng | two (before a measure word) |
-| 进来 | jìnlái | come in; enter (towards reference point) |
-| 以为 | yǐwéi | assume; think, often with a mistaken expectation |
+| 词语 | cíyǔ | word; expression; vocabulary item |
+| 句子 | jùzi | sentence |
+| 语法 | yǔfǎ | grammar |
+| 结构 | jiégòu | structure |
+| 部分 | bùfen | part; section |
+| 内容 | nèiróng | content |
+| 视频 | shìpín | video |
+| 话 | huà | speech; words; what someone says |
+| 课 | kè | lesson; class |
+| 压力 | yālì | pressure; stress |
+| 人 | rén | person; people |
 | 比赛 | bǐsài | match; competition |
-| 会 | huì | will; would; likely to; can/know how to (context-dependent) |
-| 变得 | biàn de | become; change into a state |
-| 无聊 | wúliáo | boring; bored, depending on context |
 | 结果 | jiéguǒ | result; outcome |
-| 却 | què | yet; nevertheless; contrary to expectation |
-| 非常 | fēicháng | very; extremely |
-| 疯狂 | fēngkuáng | crazy; wild; frenzied |
-| 离开 | líkāi | leave; depart |
-| 表现 | biǎoxiàn | behave; perform; show |
-| 得 | de | structural particle after a verb, linking it to a description |
-| 开明 | kāimíng | open-minded; enlightened; progressive |
-| 且 | qiě | and; moreover (often more formal) |
-| 富有 | fùyǒu | possess abundantly; be rich in |
+| 期望 | qīwàng | expectation; expectations |
 | 智慧 | zhìhuì | wisdom |
-
-## Everyday life (Lesson 7)
-| Hanzi | Pinyin | Meaning |
-|---|---|---|
+| 一天 | yì tiān | one day |
 | 今天 | jīntiān | today |
 | 昨天 | zuótiān | yesterday |
 | 明天 | míngtiān | tomorrow |
+| 昨晚 | zuówǎn | last night |
 | 早上 | zǎoshang | morning |
 | 下午 | xiàwǔ | afternoon |
 | 晚上 | wǎnshang | evening; night |
 | 今晚 | jīnwǎn | tonight |
 | 现在 | xiànzài | now |
-| 有时候 | yǒu shíhou | sometimes |
-| 经常 | jīngcháng | often; frequently |
-| 起床 | qǐchuáng | to get up; get out of bed |
-| 睡觉 | shuìjiào | to sleep; go to bed |
-| 吃饭 | chīfàn | to eat; have a meal |
-| 喝水 | hē shuǐ | to drink water |
-| 洗澡 | xǐzǎo | to bathe; take a shower |
-| 上课 | shàngkè | to attend class |
-| 回家 | huí jiā | to go home |
-| 出门 | chūmén | to go out; leave home |
-| 工作 | gōngzuò | work; to work |
-| 休息 | xiūxi | to rest; take a break |
-| 看书 | kàn shū | to read a book |
-| 玩 | wán | to play; have fun |
-| 运动 | yùndòng | exercise; to exercise |
-| 一天 | yì tiān | one day |
-| 然后 | ránhòu | then; afterwards |
-| 去 | qù | to go |
-| 忙 | máng | busy |
-| 开心 | kāixīn | happy |
-| 累 | lèi | tired |
+| 夜晚 | yèwǎn | night |
+| 头 | tóu | head; “beginning” in 从头到尾 |
+| 尾 | wěi | tail; “end” in 从头到尾 |
 
-## Notes on meaning
-- 进步 describes making progress; 提高 is especially natural when raising a measurable level or standard, e.g. 中文水平.
-- 晚上 is evening/night generally; 今晚 specifically means tonight.
-- 起床 is getting out of bed; 睡觉 is sleeping/going to bed.
-- 上课 means attending class; 学习 means learning/studying more generally.
+## 2. Verbs
 
-
-## Lesson 8 additions
-| Hanzi | Pinyin | Meaning |
+| Hanzi | Pinyin | Meaning / note |
 |---|---|---|
-| 学到 | xué dào | learn/acquire successfully; obtain as a result of learning |
-| 很多 | hěn duō | many; a lot of |
-| 新 | xīn | new |
-| 词语 | cíyǔ | word; expression; vocabulary item |
-| 也 | yě | also |
+| 想 | xiǎng | want; would like; think/miss in other contexts |
+| 写 | xiě | write |
+| 学习 | xuéxí | learn; study |
+| 学到 | xué dào | learn/acquire successfully; 到 marks the result |
+| 提高 | tígāo | raise; improve a level or standard |
+| 练习 | liànxí | practise; practice |
+| 表达 | biǎodá | express |
+| 说 | shuō | speak; say |
+| 喜欢 | xǐhuān | like |
+| 继续 | jìxù | continue |
+| 进步 | jìnbù | make progress; progress |
+| 享受 | xiǎngshòu | enjoy |
+| 起床 | qǐchuáng | get up; get out of bed |
+| 睡觉 | shuìjiào | sleep; go to bed |
+| 吃饭 | chīfàn | eat; have a meal |
+| 喝水 | hē shuǐ | drink water |
+| 洗澡 | xǐzǎo | bathe; take a shower |
+| 上课 | shàngkè | attend class |
+| 回家 | huí jiā | go home |
+| 出门 | chūmén | go out; leave home |
+| 工作 | gōngzuò | work; to work |
+| 休息 | xiūxi | rest; take a break |
+| 看书 | kàn shū | read a book |
+| 玩 | wán | play; have fun |
+| 运动 | yùndòng | exercise |
+| 去 | qù | go |
+| 来 | lái | come; also used in the pattern 通过……来…… to connect method and action |
 | 有 | yǒu | have; there is/are |
-| 一些 | yìxiē | some |
-| 句子 | jùzi | sentence |
-| 让 | ràng | let; have; ask someone to do something |
-| 给 | gěi | to/for; can mark a recipient |
+| 让 | ràng | let; have; make; cause |
+| 给 | gěi | give; can mark recipient/beneficiary (“to/for”) |
 | 解释 | jiěshì | explain |
-| 一下 | yíxià | softening particle/brief instance marker |
-| 语法 | yǔfǎ | grammar |
-| 结构 | jiégòu | structure |
-| 等 | děng | wait; in 等……以后, when/once |
-| 把 | bǎ | object-disposal construction marker |
-| 这些 | zhèxiē | these |
-| 出来 | chūlái | out; result complement indicating production/emergence |
-| 完 | wán | finish; result complement |
-| 从 | cóng | from |
-| 头 | tóu | head; beginning in 从头到尾 |
-| 到 | dào | arrive; to; result complement in 学到 |
-| 尾 | wěi | tail; end in 从头到尾 |
-| 带 | dài | lead; guide; take along |
+| 等 | děng | wait; in 等……以后, introduces “once/after…” |
+| 写出来 | xiě chūlái | write out; produce in written form |
+| 写完 | xiě wán | finish writing |
 | 分析 | fēnxī | analyse |
-| 里 | lǐ | inside; in |
-| 之前 | zhīqián | before; prior to |
-| 每 | měi | every; each |
-| 话 | huà | speech; words; sentence in 一句话 |
 | 觉得 | juéde | think; feel; have the impression |
 | 认为 | rènwéi | consider; believe |
-| 这 | zhè | this |
-| 个 | gè | general measure word |
-| 就 | jiù | then; precisely/exactly, depending on context |
-| 是 | shì | to be |
-| 课 | kè | lesson; class |
-| 真 | zhēn | really; truly |
-| 今天晚上 | jīntiān wǎnshang | tonight; this evening |
-| 不太 | bú tài | not very; not particularly |
-| 明白 | míngbai | understand; clear |
-| 第三 | dì-sān | third |
-| 第四 | dì-sì | fourth |
-| 部分 | bùfen | part; section |
-| 请 | qǐng | please |
-| 所有 | suǒyǒu | all |
-| 内容 | nèiróng | content |
 | 记录 | jìlù | record; document |
-| 下来 | xiàlái | down; in 记录下来, record and preserve |
-| 明天 | míngtiān | tomorrow |
-| 继续 | jìxù | continue |
-| 然后 | ránhòu | then; afterwards |
-| 再 | zài | then/again; in this context, afterwards |
 | 完成 | wánchéng | complete; finish |
-| 原本 | yuánběn | originally; as initially planned |
 | 计划 | jìhuà | plan; to plan |
+| 起 | qǐ | rise; appears in compounds such as 起初 / 起床, but learn each compound as a whole |
+| 离开 | líkāi | leave; depart |
+| 进来 | jìnlái | come in; enter towards the reference point |
+| 抱 | bào | hold; embrace; metaphorically “hold” hope/expectations |
+| 表现 | biǎoxiàn | display; demonstrate; behave |
+| 变 | biàn | change; become (变得 is the common expression learned here) |
 
+## 3. Adjectives and stative verbs
 
-## Quick review additions — 4 December 2026
+Mandarin descriptions often behave like verbs and do not always need a separate 是 before them.
+
 | Hanzi | Pinyin | Meaning |
 |---|---|---|
-| 真 | zhēn | really; truly |
-| 是 | shì | to be; in 真是, helps form an emphatic expression |
-| 让 | ràng | make; cause; let |
-| 人 | rén | person; people |
-| 压力 | yālì | pressure; stress |
-| 大 | dà | big; with 压力, high/great |
-| 又 | yòu | in 又……又……, both…and… |
+| 好 | hǎo | good; well |
+| 难 | nán | difficult |
+| 忙 | máng | busy |
+| 开心 | kāixīn | happy |
 | 累 | lèi | tired; tiring |
-| 啊 | a | sentence-final particle expressing emotion/emphasis |
-| 觉得 | juéde | think; feel; have the impression |
+| 新 | xīn | new |
+| 无聊 | wúliáo | boring; bored, depending on context |
+| 疯狂 | fēngkuáng | crazy; wild; intense |
+| 开明 | kāimíng | open-minded; enlightened |
+| 大 | dà | big; in 压力大, high/great (pressure) |
+| 寻常 | xúncháng | ordinary; usual |
+| 不寻常 | bù xúncháng | unusual; not ordinary |
+| 不一般 | bù yìbān | out of the ordinary; quite something |
+| 富有 | fùyǒu | rich in; possessing abundantly |
 
+## 4. Adverbs and degree / frequency words
 
-## 2026-12-05 — Daily entry: describing an unexpected evening
-
-| Chinese | Pinyin | Meaning / usage |
+| Hanzi | Pinyin | Meaning / note |
 |---|---|---|
-| 哟 | yō | Informal interjection: “yo!”, “hey!” |
-| 不寻常 | bù xúncháng | Unusual; not ordinary |
-| 不一般 | bù yìbān | Out of the ordinary; quite something |
-| 原本 | yuánběn | Originally; as things were at first |
-| 抱期望 | bào qīwàng | To hold/have expectations |
-| 起初 | qǐchū | At first; initially |
-| 还以为 | hái yǐwéi | Initially thought; often introduces a mistaken assumption |
-| 进来 | jìnlái | Come in; enter towards the speaker/reference point |
-| 比赛 | bǐsài | Match; competition |
-| 结果 | jiéguǒ | Result; outcome |
-| 却 | què | Yet; however; marks contrast with expectation |
-| 疯狂 | fēngkuáng | Crazy; wild; intense |
-| 表现 | biǎoxiàn | To display; demonstrate; behave/show |
-| 开明 | kāimíng | Open-minded; enlightened |
-| 富有 | fùyǒu | Rich in; possessing |
-| 智慧 | zhìhuì | Wisdom |
-| 有见地 | yǒu jiàndì | Insightful; having perceptive views |
-| 竟然 | jìngrán | Unexpectedly; contrary to what one expected |
-| 没想到 | méi xiǎngdào | Didn't expect; it never occurred to me |
-| 更加 | gèngjiā | Even more; to a greater degree |
-| 似乎 | sìhū | Seem; appear to |
-| 不过 | búguò | However; still; that said |
+| 每天 | měitiān | every day |
+| 很 | hěn | very; often a natural adjective linker/intensifier |
+| 还 | hái | still; also/yet in some contexts |
+| 都 | dōu | all; adds inclusive emphasis |
+| 也 | yě | also; too |
+| 有时候 | yǒu shíhou | sometimes |
+| 经常 | jīngcháng | often; frequently |
+| 然后 | ránhòu | then; afterwards |
+| 再 | zài | again; then/afterwards, depending on context |
+| 就 | jiù | then; precisely/exactly; as early as/only, depending on context |
+| 非常 | fēicháng | very; extremely |
+| 真 | zhēn | really; truly |
+| 太 | tài | too; very (often with 太……了) |
+| 更加 | gèngjiā | even more; to a greater degree |
+| 原本 | yuánběn | originally; as things were at first |
+| 起初 | qǐchū | at first; initially |
+| 却 | què | yet; nevertheless; contrary to expectation |
+| 竟然 | jìngrán | unexpectedly; contrary to what one expected |
+| 似乎 | sìhū | seemingly; apparently |
+| 不太 | bú tài | not very; not particularly |
+| 一些 | yìxiē | some; a few |
+| 很多 | hěn duō | many; a lot of |
+
+## 5. Pronouns, demonstratives, and reference words
+
+| Hanzi | Pinyin | Meaning |
+|---|---|---|
+| 我 | wǒ | I; me |
+| 你 | nǐ | you |
+| 自己 | zìjǐ | oneself; self |
+| 大家 | dàjiā | everyone |
+| 这 | zhè | this |
+| 这些 | zhèxiē | these |
+| 那 | nà | that; those |
+| 每 | měi | every; each |
+| 所有 | suǒyǒu | all; the entirety of |
+| 两 | liǎng | two (used before a measure word) |
+
+## 6. Conjunctions and linking expressions
+
+| Hanzi | Pinyin | Meaning / use |
+|---|---|---|
+| 因为 | yīnwèi | because |
+| 所以 | suǒyǐ | so; therefore |
+| 虽然 | suīrán | although |
+| 但是 | dànshì | but; however |
+| 但 | dàn | but |
+| 而且 | érqiě | moreover; furthermore (introduced in explanation/examples if applicable) |
+| 且 | qiě | and; moreover; often more formal |
+| 又 | yòu | in 又……又……, both…and… |
+| 不过 | búguò | however; that said |
+| 如果 | rúguǒ | if (contrast term used when explaining 等……以后) |
+
+## 7. Prepositions, coverbs, and time / relation markers
+
+Some of these words have several grammatical functions; the table gives the use learned so far.
+
+| Hanzi | Pinyin | Meaning / use |
+|---|---|---|
+| 通过 | tōngguò | through; by means of |
+| 当……时 | dāng……shí | when; at the time that |
+| 从 | cóng | from |
+| 到 | dào | to; until; arrive; also a result complement in 学到 |
+| 之前 | zhīqián | before; prior to |
+| 里 | lǐ | inside; in |
+| 以后 | yǐhòu | after; afterwards |
+| 时 | shí | when; time marker after a noun/event |
+| 晚 | wǎn | late; appears in 昨晚 / 晚上, which should be learned as compounds |
+
+## 8. Particles and grammatical markers
+
+| Hanzi | Pinyin | Function |
+|---|---|---|
+| 的 | de | links a modifier to a noun; also marks possession |
+| 得 | de | structural particle after a verb, linking it to a description (e.g. 表现得很好) |
+| 了 | le | aspect/change-of-state particle; not simply a universal past-tense marker |
+| 吗 | ma | question particle (introduced in recognition/examples) |
+| 啊 | a | sentence-final particle expressing emotion/emphasis |
+| 把 | bǎ | marks the object in a 把-construction before the verb |
+| 一下 | yíxià | softens a request/action or presents it as one brief instance |
+| 出来 | chūlái | directional/result complement: out; bring into view/existence |
+| 完 | wán | result complement: finish/completion |
+| 下来 | xiàlái | directional/result complement; in 记录下来, record and preserve |
+| 在 | zài | location word; before a verb, can mark an ongoing action |
+| 是 | shì | to be; also part of emphatic expression 真是 |
+
+## 9. Measure words and number expressions
+
+| Hanzi | Pinyin | Meaning / use |
+|---|---|---|
+| 个 | gè | general measure word; e.g. 一个句子, 是个夜晚 |
+| 一 | yī / yí | one; pronunciation changes with tone-sandhi rules in connected speech |
+| 两 | liǎng | two before a measure word; e.g. 两个人 |
+| 分 | fēn | minute; also part/division in other contexts |
+| 秒 | miǎo | second |
+
+## 10. Interjections and conversational expressions
+
+| Hanzi | Pinyin | Meaning / use |
+|---|---|---|
+| 哟 | yō | “yo!”; “hey!” informal interjection |
+| 哈哈 | hāhā | haha; laughter |
+
+## 11. Useful multi-word expressions
+
+| Expression | Pinyin | Meaning |
+|---|---|---|
+| 通过……来…… | tōngguò……lái…… | do something by means of… |
+| 说好中文 | shuō hǎo Zhōngwén | speak Chinese well |
+| 中文水平 | Zhōngwén shuǐpíng | Chinese proficiency |
+| 因为……所以…… | yīnwèi……suǒyǐ…… | because…therefore… |
+| 虽然……但是…… | suīrán……dànshì…… | although…but… |
+| 每天都…… | měitiān dōu…… | every single day… |
+| 又……又…… | yòu……yòu…… | both…and… |
+| 让人…… | ràng rén…… | make people…; make one feel… |
+| 压力大 | yālì dà | be under a lot of pressure; stressful |
+| 抱希望 | bào xīwàng | hold hope |
+| 抱期望 | bào qīwàng | have/hold expectations |
+| 还以为 | hái yǐwéi | initially thought; assumed (often wrongly) |
+| 没想到 | méi xiǎngdào | didn't expect; to one's surprise |
+| 变得 + adjective | biàn de…… | become… |
+| 表现得 + description | biǎoxiàn de…… | behave/display oneself in a… way |
+| 从头到尾 | cóngtóu dào wěi | from beginning to end |
+| 带我分析 | dài wǒ fēnxī | guide me through analysing |
+| 解释一下 | jiěshì yíxià | explain (softened request) |
+| 写出来 | xiě chūlái | write out; put into written form |
+| 写完 | xiě wán | finish writing |
+| 有见地 | yǒu jiàndì | insightful; having perceptive views |
+| 真是…… | zhēn shì…… | really is…; emphatic conversational expression |
+
+## Notes on classification
+- Mandarin word classes are flexible. A word's grammatical class can depend on its position and function in a sentence.
+- Some common descriptions (e.g. 忙, 累, 开心, 无聊) are often called adjectives in learner materials, but function like stative verbs in Mandarin grammar.
+- Some entries above are compounds or fixed expressions rather than single morphemes. Learn the expression as a usable unit, then study its components.
+- 的、得、了、把、出来、完 are grammatical items, not ordinary content vocabulary; they have their own section.
+- This is a cumulative index, not a claim that every item has only one possible grammatical classification.
