@@ -196,3 +196,31 @@ This index gathers vocabulary taught through Lesson 7. See daily-life vocabulary
 | 累 | lèi | tired; tiring |
 | 啊 | a | sentence-final particle expressing emotion/emphasis |
 | 觉得 | juéde | think; feel; have the impression |
+
+
+## 2026-12-05 — Daily entry: describing an unexpected evening
+
+| Chinese | Pinyin | Meaning / usage |
+|---|---|---|
+| 哟 | yō | Informal interjection: “yo!”, “hey!” |
+| 不寻常 | bù xúncháng | Unusual; not ordinary |
+| 不一般 | bù yìbān | Out of the ordinary; quite something |
+| 原本 | yuánběn | Originally; as things were at first |
+| 抱期望 | bào qīwàng | To hold/have expectations |
+| 起初 | qǐchū | At first; initially |
+| 还以为 | hái yǐwéi | Initially thought; often introduces a mistaken assumption |
+| 进来 | jìnlái | Come in; enter towards the speaker/reference point |
+| 比赛 | bǐsài | Match; competition |
+| 结果 | jiéguǒ | Result; outcome |
+| 却 | què | Yet; however; marks contrast with expectation |
+| 疯狂 | fēngkuáng | Crazy; wild; intense |
+| 表现 | biǎoxiàn | To display; demonstrate; behave/show |
+| 开明 | kāimíng | Open-minded; enlightened |
+| 富有 | fùyǒu | Rich in; possessing |
+| 智慧 | zhìhuì | Wisdom |
+| 有见地 | yǒu jiàndì | Insightful; having perceptive views |
+| 竟然 | jìngrán | Unexpectedly; contrary to what one expected |
+| 没想到 | méi xiǎngdào | Didn't expect; it never occurred to me |
+| 更加 | gèngjiā | Even more; to a greater degree |
+| 似乎 | sìhū | Seem; appear to |
+| 不过 | búguò | However; still; that said |
