@@ -96,3 +96,20 @@ Note: Sentence 28 contains 了 and is included as an example of a completed meal
 40. 这件事让人很累。 — This matter makes people very tired.
 41. 又忙又累。 — Both busy and tired.
 42. 又贵又不好吃。 — Both expensive and not tasty.
+
+
+## 2026-12-05 — Daily entry: expectations and a surprising outcome
+
+1. **哟，大家好！** — Yō, dàjiā hǎo! — Yoo, hello everyone!
+2. **昨晚真是个不寻常的夜晚。** — Zuówǎn zhēn shì ge bù xúncháng de yèwǎn. — Last night really was an unusual night.
+3. **我原本没抱太大期望。** — Wǒ yuánběn méi bào tài dà qīwàng. — I originally didn't have particularly high expectations.
+4. **起初，当那两个人进来的时候，我还以为比赛会变得很无聊。** — Qǐchū, dāng nà liǎng ge rén jìnlái de shíhou, wǒ hái yǐwéi bǐsài huì biàn de hěn wúliáo. — At first, when those two people came in, I thought the match would become really boring.
+5. **但结果却非常疯狂。** — Dàn jiéguǒ què fēicháng fēngkuáng. — But the outcome was absolutely wild.
+6. **没想到最后竟然这么疯狂！** — Méi xiǎngdào zuìhòu jìngrán zhème fēngkuáng! — I didn't expect it to turn out this wild!
+7. **大家离开时似乎都变得更加开明，也更有见地了。** — Dàjiā líkāi shí sìhū dōu biàn de gèngjiā kāimíng, yě gèng yǒu jiàndì le. — Everyone seemed to leave more open-minded and with greater insight.
+
+### Translation choice notes
+- 比赛 assumes “game” means a match/competition. If the event was a general social activity or gathering, 活动 (huódòng) may be more suitable.
+- 不寻常 is neutral “unusual”; 不一般 is more conversational “out of the ordinary.”
+- 表现得开明 describes how people behaved/displayed themselves; 变得更加开明 describes a change in their outlook.
+- 富有智慧 is a more literal “possessing wisdom”; 有见地 is often a more natural way to say “insightful / having thoughtful perspectives.”
