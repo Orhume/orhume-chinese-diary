@@ -45,3 +45,21 @@ Update this table after each lesson. Use “Practised” only when the learner h
 | 又……又…… | Lesson 8 quick review | Introduced | Make an original sentence linking two qualities |
 | 真是 and 啊 | Lesson 8 quick review | Introduced | Notice emphasis and emotional tone |
 | 压力大 | Lesson 8 quick review | Introduced | Reuse in a sentence about school/work |
+
+
+## 2026-12-05 — New material introduced (not yet mastered)
+
+- [ ] 不 + adjective: negation (不寻常).
+- [ ] Measure word 个 in 是个 + noun phrase.
+- [ ] 原本 for original state/expectation.
+- [ ] 抱期望 / 抱希望 as metaphorical “hold expectations/hope.”
+- [ ] 当……时 for “when…”.
+- [ ] 还以为 for an assumption later contradicted by reality.
+- [ ] 会 for anticipated/predicted outcome.
+- [ ] 变得 + adjective for “become…”.
+- [ ] 却 for unexpected contrast.
+- [ ] 没想到 and 竟然 for surprise.
+- [ ] Noun/event + 时 for “when…”.
+- [ ] 表现得 + description vs 变得 + adjective.
+- [ ] 更加, 似乎, 有见地, 也 for nuanced descriptions.
+- [ ] Reconstruct today's paragraph from English into Mandarin.
