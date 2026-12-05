@@ -63,3 +63,17 @@ Update this table after each lesson. Use “Practised” only when the learner h
 - [ ] 表现得 + description vs 变得 + adjective.
 - [ ] 更加, 似乎, 有见地, 也 for nuanced descriptions.
 - [ ] Reconstruct today's paragraph from English into Mandarin.
+
+
+## 2026-12-05 — Learning goals and expressive fluency (introduced; not yet tested)
+
+- [ ] 认真地 + verb: adverbial manner marker 地.
+- [ ] 对待 + object: treat/approach something.
+- [ ] 过程 versus 旅程: process versus metaphorical journey.
+- [ ] 说一口流利的中文: idiomatic expression for speaking fluent Chinese.
+- [ ] 或者更确切地说: discourse phrase for refining a statement.
+- [ ] 更 + adjective + 地 + verb: e.g. 更高效地表达.
+- [ ] 用 + language/means + 表达 + object.
+- [ ] 高效地 versus 有效地 versus 自如地: efficiency, effectiveness, ease/naturalness.
+
+Next practice: explain the difference between 高效地 and 有效地, then create one original sentence using 用中文表达自己的想法.
