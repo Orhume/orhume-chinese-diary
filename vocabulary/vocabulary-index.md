@@ -50,6 +50,39 @@ This index gathers vocabulary taught through Lesson 7. See daily-life vocabulary
 | 很 | hěn | very; often a natural adjective linker/intensifier |
 | 了 | le | particle with several uses, including completed action or change of state |
 
+
+
+## 5 December 2026 — Diary Entry 1
+| Hanzi | Pinyin | Meaning |
+|---|---|---|
+| 哟 | yō | yo; hey (informal interjection) |
+| 昨晚 | zuówǎn | last night |
+| 不寻常 | bù xúncháng | unusual; not ordinary |
+| 原本 | yuánběn | originally; initially |
+| 抱期望 | bào qīwàng | hold expectations |
+| 期望 | qīwàng | expectation; to expect |
+| 起初 | qǐchū | initially; at first |
+| 当……时 | dāng…shí | when…; at the time that… |
+| 那 | nà | that; those |
+| 两 | liǎng | two (before a measure word) |
+| 进来 | jìnlái | come in; enter (towards reference point) |
+| 以为 | yǐwéi | assume; think, often with a mistaken expectation |
+| 比赛 | bǐsài | match; competition |
+| 会 | huì | will; would; likely to; can/know how to (context-dependent) |
+| 变得 | biàn de | become; change into a state |
+| 无聊 | wúliáo | boring; bored, depending on context |
+| 结果 | jiéguǒ | result; outcome |
+| 却 | què | yet; nevertheless; contrary to expectation |
+| 非常 | fēicháng | very; extremely |
+| 疯狂 | fēngkuáng | crazy; wild; frenzied |
+| 离开 | líkāi | leave; depart |
+| 表现 | biǎoxiàn | behave; perform; show |
+| 得 | de | structural particle after a verb, linking it to a description |
+| 开明 | kāimíng | open-minded; enlightened; progressive |
+| 且 | qiě | and; moreover (often more formal) |
+| 富有 | fùyǒu | possess abundantly; be rich in |
+| 智慧 | zhìhuì | wisdom |
+
 ## Everyday life (Lesson 7)
 | Hanzi | Pinyin | Meaning |
 |---|---|---|
