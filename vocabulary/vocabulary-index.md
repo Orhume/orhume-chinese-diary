@@ -253,3 +253,45 @@ Some of these words have several grammatical functions; the table gives the use 
 - Some entries above are compounds or fixed expressions rather than single morphemes. Learn the expression as a usable unit, then study its components.
 - 的、得、了、把、出来、完 are grammatical items, not ordinary content vocabulary; they have their own section.
 - This is a cumulative index, not a claim that every item has only one possible grammatical classification.
+
+
+## Vocabulary added — 5 December 2026 (learning goals)
+
+### Nouns and noun phrases
+| Hanzi | Pinyin | Meaning |
+|---|---|---|
+| 过程 | guòchéng | process; course of development |
+| 旅程 | lǚchéng | journey; trip; metaphorical journey |
+| 流利 | liúlì | fluency; fluent (in speech/language) |
+| 一口流利的中文 | yì kǒu liúlì de Zhōngwén | fluent Chinese (idiomatically, “a fluent command of Chinese”) |
+
+### Verbs
+| Hanzi | Pinyin | Meaning |
+|---|---|---|
+| 对待 | duìdài | treat; approach; regard |
+| 讲 | jiǎng | speak; talk; explain; tell (context-dependent) |
+
+### Adjectives and stative verbs
+| Hanzi | Pinyin | Meaning |
+|---|---|---|
+| 认真 | rènzhēn | serious; conscientious; earnest |
+| 确切 | quèqiè | exact; precise |
+| 高效 | gāoxiào | efficient; high-efficiency |
+
+### Adverbs and degree words
+| Hanzi | Pinyin | Meaning |
+|---|---|---|
+| 更 | gèng | more; even more |
+| 更确切地说 | gèng quèqiè de shuō | more precisely speaking; to be more exact |
+
+### Grammatical markers and expressions
+| Hanzi | Pinyin | Meaning / use |
+|---|---|---|
+| 地 | de | adverbial marker; links a manner description to a verb |
+| 或者 | huòzhě | or; alternatively (often between alternatives) |
+| 一口 | yì kǒu | literally “one mouthful”; a measure-like expression in 一口流利的中文, describing a fluent command/speech |
+| 用……表达…… | yòng……biǎodá…… | express… using… |
+| 自己的想法 | zìjǐ de xiǎngfǎ | one's own thoughts/ideas |
+
+### Classification note
+认真 and 确切 can describe qualities, while 认真地 / 确切地 function adverbially before a verb. 高效 is an adjective in 更高效地用中文表达, where 地 turns the description into “more efficiently.”
