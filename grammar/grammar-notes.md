@@ -344,3 +344,62 @@ The distinction needs further practice.
 
 ### Register observation
 哟，大家好 and 哈哈 are casual, while 开明、且、富有智慧 are more elevated or formal. This contrast may be intentional and humorous. Register should be judged in context, not only by grammatical correctness.
+
+
+## 2026-12-05 — Describing expectations, surprise, and reactions
+
+### 1. 不 + adjective
+Negates an adjective: 不寻常 = unusual (not ordinary); 不忙 = not busy; 不难 = not difficult.
+
+### 2. 是 + measure word + noun
+A measure word commonly appears between 是 and a countable noun phrase in expressions such as 昨晚真是个不寻常的夜晚 (Last night really was an unusual night). 个 is the common spoken measure word here.
+
+### 3. 原本 + clause
+原本 (yuánběn) frames the original state, plan, or expectation: 我原本没抱太大期望 = I originally didn't have particularly high expectations.
+
+### 4. 抱 + abstract noun
+抱 (literally “hold/embrace”) appears metaphorically in expressions such as 抱希望 (hold hope) and 抱期望 (have/hold expectations). 没抱太大期望 means one did not have particularly high expectations; it is more nuanced than having no expectations at all.
+
+### 5. 当……时
+当 + event/situation + 时 = when… Example: 当那两个人进来的时候 = when those two people came in. 时 can follow a time or event to form a temporal phrase.
+
+### 6. 还以为
+还以为 (hái yǐwéi) = initially thought / was under the impression that. It commonly introduces an assumption that later proves incorrect or is contrasted with reality. Example: 我还以为你不来了 = I thought you weren't coming.
+
+### 7. 会 + verb/adjective
+会 can express an anticipated or predicted outcome, often translated as “would” in a past-context prediction: 我以为比赛会变得很无聊 = I thought the match would become boring.
+
+### 8. 变得 + adjective
+变得 (biàn de) means “become” and introduces a resulting state: 变得很无聊 = become very boring.
+
+### 9. 却 for unexpected contrast
+却 (què) marks a contrast between expectation and reality: 我以为会很无聊，结果却非常疯狂 = I thought it would be boring, but the result was wild after all.
+
+### 10. 没想到 / 竟然
+没想到 = didn't expect / never thought that; 竟然 = unexpectedly / to one's surprise. They make the surprising outcome explicit. Example: 没想到最后竟然这么疯狂！= I didn't expect it to turn out this wild!
+
+### 11. 时 as “when”
+A noun/event + 时 creates a time phrase: 大家离开时 = when everyone was leaving / when everyone left.
+
+### 12. 表现得 + description
+表现 (biǎoxiàn) = display/demonstrate/behave; 得 introduces a description of how someone performs or behaves. 表现得很开明 can mean “displayed/behaved in a very open-minded way.” It may imply observable conduct rather than an internal change of perspective.
+
+### 13. 更加 + adjective
+更加 (gèngjiā) = even more / to a greater degree. Example: 更加开明 = more open-minded.
+
+### 14. 似乎 + clause
+似乎 (sìhū) = seem/appear to; useful when describing an impression rather than asserting something as certain.
+
+### 15. 有见地
+有见地 (yǒu jiàndì) = insightful / having perceptive views. It is a more idiomatic way to describe thoughtful insight than a literal “rich in wisdom” in some conversational contexts.
+
+### 16. 也 + parallel phrase
+也 links an additional quality or action: 更加开放，也更有见地 = more open-minded and also more insightful.
+
+### Translation nuance
+- 不寻常的夜晚: an unusual night; neutral and clear.
+- 不一般的夜晚: an out-of-the-ordinary night; conversational and expressive.
+- 表现得开明: displayed open-minded behaviour.
+- 变得更加开明: became more open-minded.
+- 有智慧: wise / possessing wisdom.
+- 有见地: insightful / having good perspective.
