@@ -113,3 +113,20 @@ Note: Sentence 28 contains 了 and is included as an example of a completed meal
 - 不寻常 is neutral “unusual”; 不一般 is more conversational “out of the ordinary.”
 - 表现得开明 describes how people behaved/displayed themselves; 变得更加开明 describes a change in their outlook.
 - 富有智慧 is a more literal “possessing wisdom”; 有见地 is often a more natural way to say “insightful / having thoughtful perspectives.”
+
+
+## 2026-12-05 — Learning goals and self-expression
+
+1. **我非常认真地对待我的中文学习过程。** — Wǒ fēicháng rènzhēn de duìdài wǒ de Zhōngwén xuéxí guòchéng. — I take my Chinese-learning process very seriously.
+2. **因为我真的想说一口流利的中文。** — Yīnwèi wǒ zhēn de xiǎng shuō yì kǒu liúlì de Zhōngwén. — Because I genuinely want to speak fluent Chinese.
+3. **更确切地说，我想更高效地用中文表达自己的想法。** — Gèng quèqiè de shuō, wǒ xiǎng gèng gāoxiào de yòng Zhōngwén biǎodá zìjǐ de xiǎngfǎ. — More precisely, I want to express my thoughts more efficiently in Chinese.
+4. **我想更自如、更有效地用中文表达自己的想法。** — Wǒ xiǎng gèng zìrú, gèng yǒuxiào de yòng Zhōngwén biǎodá zìjǐ de xiǎngfǎ. — I want to express my thoughts in Chinese more naturally and effectively.
+5. **我认真地学习中文。** — I study Chinese conscientiously.
+6. **我认真地对待中文学习。** — I take Chinese learning seriously.
+7. **我用中文表达自己的想法。** — I express my thoughts in Chinese.
+8. **我想更清楚地表达自己的想法。** — I want to express my thoughts more clearly.
+
+### Wording notes
+- 过程 = process; 旅程 = journey (metaphorical).
+- 说一口流利的中文 is the safest, most natural general expression for speaking fluent Chinese; 讲 is also possible in some contexts.
+- 更高效地 = more efficiently; 更有效地 = more effectively; 更自如地 = more naturally/with greater ease.
