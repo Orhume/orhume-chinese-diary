@@ -253,3 +253,94 @@ Contrast:
 - 今天很累 — Today is tiring / I'm tired today; direct description.
 - 今天让人很累 — Today makes people tired; highlights the effect.
 - 今天真是让人压力大又累啊 — emphatic, expressive, conversational complaint.
+
+
+
+## 18. Narrating an event and contrasting expectation with reality (5 December 2026)
+
+### 不寻常的 + noun
+不 (not) + 寻常 (ordinary) = unusual. 的 links the description to its noun:
+- 不寻常的夜晚 — an unusual night.
+- 有趣的游戏 — an interesting game.
+- 很忙的一天 — a very busy day.
+
+### 原本 — originally / initially
+原本 establishes the initial state before something changes:
+- 我原本不想去。— I originally didn't want to go.
+- 他原本很开心。— He was originally very happy.
+
+### 抱期望 — hold expectations
+抱 literally means hold/embrace, but can be used metaphorically:
+- 抱期望 — hold expectations.
+- 抱希望 — hold hope.
+- 没抱太大期望 — did not have particularly high expectations / wasn't expecting much.
+This does not mean exactly the same as 没有期望 (had no expectations).
+
+### 起初 and 当……时
+- 起初 = at first; initially. Useful narrative sequence: 起初 (at first), 后来 (later), 最后 (finally).
+- 当 + event + 时 = when/at the time that an event happens.
+- 当那两个人进来时 — when those two people came in.
+- 离开时 — when leaving; 进来时 — when coming in; 学习时 — when studying.
+
+### 两 versus 二
+两 is normally used before measure words for a quantity of two:
+- 两个人 — two people.
+- 两本书 — two books.
+- 两个小时 — two hours.
+二 appears in counting, number formation, and fixed numerical expressions:
+- 二十个人 — twenty people.
+
+### Directional compounds: 进来 and 进去
+- 进 = enter; 来 = towards the speaker/reference point.
+- 进来 = come in; 进去 = go in.
+- 出来 = come out; 出去 = go out.
+
+### 以为 — assume / think, often mistakenly
+以为 introduces an assumption or belief that often turns out to be wrong:
+- 我以为你不来了。— I thought you weren't coming.
+- 我还以为你已经走了。— I thought you had already left!
+Contrast:
+- 觉得 = feel/think/have an impression; conversational.
+- 认为 = consider/believe; often more formal or analytical.
+- 以为 = assume; often with an implication that reality differs.
+
+### 会 for prediction or expectation
+会 can mean can/be able to, will, or be likely to, depending on context. In 我以为比赛会很无聊, it expresses an expected event. English renders it as “would” because the expectation is viewed from a past point:
+- 我以为比赛会很无聊。— I thought the match would be boring.
+
+### 变得 + description
+变 = change/become; 得 links the verb to a resulting description:
+- 比赛变得很无聊 — the match becomes boring.
+- 天气变得很冷 — the weather becomes very cold.
+Compare:
+- 比赛很无聊 — the match is boring (state).
+- 比赛变得很无聊 — the match becomes boring (change into a state).
+
+### 却 — contrast with expectation
+却 means yet/nevertheless and highlights a result contrary to what was expected:
+- 结果非常疯狂 — the result was crazy.
+- 结果却非常疯狂 — yet the result was crazy.
+Often follows the subject/topic or the contrastive phrase, depending on sentence structure.
+
+### Verb + 得 + description
+得 after a verb links the action to a description of its manner or quality:
+- 他说得很好。— He speaks very well.
+- 她唱得很好听。— She sings beautifully.
+- 他表现得很冷静。— He behaved calmly.
+- 大家表现得非常开明。— Everyone behaved in a very open-minded way.
+
+Do not confuse:
+- 的 (de): often links a modifier to a noun.
+- 得 (de): follows a verb and introduces a description/result.
+- 地 (de): can mark an adverbial modifier before a verb.
+The distinction needs further practice.
+
+### 且 and 富有
+- 且 = and/moreover; often more formal or literary than 和.
+- 富有 + abstract quality = be rich in / possess abundantly.
+- 富有智慧 — be full of wisdom; wise.
+- 富有经验 — experienced; rich in experience.
+- 富有创造力 — creative; full of creativity.
+
+### Register observation
+哟，大家好 and 哈哈 are casual, while 开明、且、富有智慧 are more elevated or formal. This contrast may be intentional and humorous. Register should be judged in context, not only by grammatical correctness.
