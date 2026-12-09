@@ -72,13 +72,13 @@ This is a model passage, not a learner-produced diary. 然后 (“then/afterward
 
 今天，我把手机的语言从法语改成了中文。刚开始，我觉得有一点难，但是我很开心，因为我每天都能学到新的词语。
 
-我打开聊天软件，看到了新的信息。朋友正在输入中。我想回复他，可是我不知道怎么说。后来，我看到了“点击可查看”和“保存了你在聊天中发送的 Snap”。
+我打开聊天软件，看到了新的信息。朋友正在输入。我想回复他，可是我不知道怎么说。后来，我看到了“点击可查看”和“保存了你在聊天中发送的 Snap”。
 
 我觉得这些通知很有意思。我也学到了“回复”“回应”“发送”“附件”和“通知中心”这些词语。虽然有些词看起来很像，但是它们的意思不一样。
 
 然后，我问：“这部手机怎么保存图片？”我想把朋友发送的图片保存下来。朋友回复我说：“点击这里就可以查看。”
 
-下午，我出门了。我走过一条不长的路，去了市中心。路上，我看到一个年轻人正在给朋友发送信息。他们聊得很开心。
+下午，我出门了。我走在一条不长的路上，然后去了市中心。路上，我看到一个年轻人正在给朋友发送信息。他们聊得很开心。
 
 晚上，我回家以后，继续学习中文。我把今天学到的新词语写进日记，也练习用中文表达自己的想法。
 
@@ -88,13 +88,13 @@ This is a model passage, not a learner-produced diary. 然后 (“then/afterward
 
 Jīntiān, wǒ bǎ shǒujī de yǔyán cóng Fǎyǔ gǎi chéng le Zhōngwén. Gāng kāishǐ, wǒ juéde yǒu yìdiǎn nán, dànshì wǒ hěn kāixīn, yīnwèi wǒ měitiān dōu néng xué dào xīn de cíyǔ.
 
-Wǒ dǎkāi liáotiān ruǎnjiàn, kàn dào le xīn de xìnxī. Péngyou zhèngzài shūrù zhōng. Wǒ xiǎng huífù tā, kěshì wǒ bù zhīdào zěnme shuō. Hòulái, wǒ kàn dào le “diǎnjī kě chákàn” hé “bǎocún le nǐ zài liáotiān zhōng fāsòng de Snap”.
+Wǒ dǎkāi liáotiān ruǎnjiàn, kàn dào le xīn de xìnxī. Péngyou zhèngzài shūrù. Wǒ xiǎng huífù tā, kěshì wǒ bù zhīdào zěnme shuō. Hòulái, wǒ kàn dào le “diǎnjī kě chákàn” hé “bǎocún le nǐ zài liáotiān zhōng fāsòng de Snap”.
 
 Wǒ juéde zhèxiē tōngzhī hěn yǒuyìsi. Wǒ yě xué dào le “huífù”, “huíyìng”, “fāsòng”, “fùjiàn” hé “tōngzhī zhōngxīn” zhèxiē cíyǔ. Suīrán yǒuxiē cí kàn qǐlái hěn xiàng, dànshì tāmen de yìsi bù yíyàng.
 
 Ránhòu, wǒ wèn: “Zhè bù shǒujī zěnme bǎocún túpiàn?” Wǒ xiǎng bǎ péngyou fāsòng de túpiàn bǎocún xiàlái. Péngyou huífù wǒ shuō: “Diǎnjī zhèlǐ jiù kěyǐ chákàn.”
 
-Xiàwǔ, wǒ chūmén le. Wǒ zǒu guò yì tiáo bù cháng de lù, qù le shì zhōngxīn. Lù shàng, wǒ kàn dào yí ge niánqīng rén zhèngzài gěi péngyou fāsòng xìnxī. Tāmen liáo de hěn kāixīn.
+Xiàwǔ, wǒ chūmén le. Wǒ zǒu zài yì tiáo bù cháng de lù shàng, ránhòu qù le shì zhōngxīn. Lù shàng, wǒ kàn dào yí ge niánqīng rén zhèngzài gěi péngyou fāsòng xìnxī. Tāmen liáo de hěn kāixīn.
 
 Wǎnshang, wǒ huí jiā yǐhòu, jìxù xuéxí Zhōngwén. Wǒ bǎ jīntiān xué dào de xīn cíyǔ xiě jìn rìjì, yě liànxí yòng Zhōngwén biǎodá zìjǐ de xiǎngfǎ.
 
