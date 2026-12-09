@@ -295,3 +295,82 @@ Some of these words have several grammatical functions; the table gives the use 
 
 ### Classification note
 认真 and 确切 can describe qualities, while 认真地 / 确切地 function adverbially before a verb. 高效 is an adjective in 更高效地用中文表达, where 地 turns the description into “more efficiently.”
+
+
+## Vocabulary added — 9 December 2026 (phone interface and screenshot reading)
+
+### Nouns and noun phrases
+| Hanzi | Pinyin | Meaning |
+|---|---|---|
+| 手机 | shǒujī | mobile phone |
+| 语言 | yǔyán | language |
+| 信息 | xìnxī | information; message |
+| 图片 | túpiàn | picture; image |
+| 影片 | yǐngpiàn | film; movie; video (usage varies by region) |
+| 附件 | fùjiàn | attachment; enclosure |
+| 内容 | nèiróng | content |
+| 聊天 | liáotiān | chat; conversation |
+| 通知 | tōngzhī | notification; notice |
+| 通知中心 | tōngzhī zhōngxīn | notification centre |
+| 市中心 | shì zhōngxīn | city centre |
+| 中心 | zhōngxīn | centre; core |
+| 路 | lù | road; route |
+| 裤子 | kùzi | trousers; pants |
+| 公用电话 | gōngyòng diànhuà | public telephone |
+| 法语 | Fǎyǔ | French language |
+
+### Verbs
+| Hanzi | Pinyin | Meaning |
+|---|---|---|
+| 回复 | huífù | reply; answer (e.g. a message/email) |
+| 回应 | huíyìng | respond; response |
+| 发送 | fāsòng | send; transmit |
+| 输入 | shūrù | input; enter text/data |
+| 保存 | bǎocún | save; preserve |
+| 点击 | diǎnjī | click; tap |
+| 查看 | chákàn | view; inspect |
+| 截屏 | jiépíng | take a screenshot; screen capture |
+| 住 | zhù | live; reside |
+| 穿 | chuān | wear; put on; pass through |
+| 走 | zǒu | walk; go |
+| 通知 | tōngzhī | notify; inform |
+
+### Adjectives and stative verbs
+| Hanzi | Pinyin | Meaning |
+|---|---|---|
+| 新 | xīn | new |
+| 紧 | jǐn | tight; tense; urgent |
+| 长 | cháng | long |
+| 不一样 | bù yíyàng | different; not the same |
+| 有意思 | yǒuyìsi | interesting; meaningful |
+
+### Adverbs, conjunctions, and other useful words
+| Hanzi | Pinyin | Meaning |
+|---|---|---|
+| 刚开始 | gāng kāishǐ | at the beginning; initially |
+| 正在 | zhèngzài | currently; in the middle of doing something |
+| 后来 | hòulái | later; afterwards |
+| 可是 | kěshì | but; however (conversational) |
+| 能 | néng | can; be able to |
+| 一点 | yìdiǎn | a little; a bit |
+| 看起来 | kàn qǐlái | look; seem |
+| 路上 | lù shàng | on the way; along the road |
+| 以后 | yǐhòu | after; afterwards |
+
+### Measure words and grammatical items
+| Hanzi | Pinyin | Meaning / use |
+|---|---|---|
+| 部 | bù | measure word for films, some machines/devices, and certain substantial works; e.g. 这部手机 |
+| 条 | tiáo | measure word for long, narrow things; e.g. 一条路、一条裤子 |
+| 中 | zhōng | in the middle of; during; in a process, as in 输入中 |
+| 正在 | zhèngzài | progressive marker before a verb: 正在输入 |
+| 得 | de | structural particle linking a verb to a description: 聊得很开心 |
+| 进 | jìn | enter/in; result/directional complement in 写进日记 |
+
+### Distinctions and caution
+- 回复 is a common choice for replying to a message or email; 回应 emphasises responding/reacting; 回答 is especially common for answering a question.
+- 信息 is the whole word for information/message. 信 and 息 have separate character meanings, but do not treat every dictionary gloss for each character as a normal standalone modern word.
+- 复 (fù) and 覆 (fù) are different characters. 复 occurs in compounds such as 回复; 覆 often means cover/overturn. Do not confuse them.
+- 影片 is film/movie and is also used for video in some regional usage; 视频 is a common general word for video.
+- The dictionary's machine translation for 回家回复 should not be memorised as a fixed phrase. Read 回家 and 回复 as separate useful items unless a full sentence supplies the relationship.
+- 这部手机 uses 部 as a measure word; 公用电话 is a public telephone, not a general word for phone.
