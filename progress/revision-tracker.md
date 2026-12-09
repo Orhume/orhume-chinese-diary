@@ -77,3 +77,20 @@ Update this table after each lesson. Use “Practised” only when the learner h
 - [ ] 高效地 versus 有效地 versus 自如地: efficiency, effectiveness, ease/naturalness.
 
 Next practice: explain the difference between 高效地 and 有效地, then create one original sentence using 用中文表达自己的想法.
+
+
+## 2026-12-09 — Phone interface and screenshot reading (introduced; not yet tested)
+
+- [ ] 输入中: recognise 中 as “in progress” in interface labels.
+- [ ] 回复 versus 回应 versus 回答: choose according to message, reaction, or question.
+- [ ] 点击可查看: understand 可 as can/may in interface instructions.
+- [ ] 部 and 条: use measure words with 手机/电影 and 路/裤子.
+- [ ] 信息: learn as a compound meaning information/message; do not overgeneralise separate character meanings.
+- [ ] 得 versus 的 versus 地: distinguish the three grammatical functions despite identical pronunciation.
+- [ ] 对 + object + 进行 + action: recognise formal “carry out an action concerning…” structure.
+- [ ] 一次: use 次 to count occurrences of an action.
+- [ ] 截屏: recognise and describe screenshot actions.
+
+Assessment record update — 9 December 2026:
+- Screenshot vocabulary mini-quiz: 4/4 correct. The learner correctly identified 回复 for replying to an email/message, 条 as a measure word, 输入中 as currently entering text, and 通知中心 as notification centre.
+- The new story passage is assigned for reading comprehension; do not mark its vocabulary or grammar mastered until the learner attempts the questions.
