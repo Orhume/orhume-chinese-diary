@@ -130,3 +130,26 @@ Note: Sentence 28 contains 了 and is included as an example of a completed meal
 - 过程 = process; 旅程 = journey (metaphorical).
 - 说一口流利的中文 is the safest, most natural general expression for speaking fluent Chinese; 讲 is also possible in some contexts.
 - 更高效地 = more efficiently; 更有效地 = more effectively; 更自如地 = more naturally/with greater ease.
+
+
+## 2026-12-09 — Phone language and interface vocabulary
+
+43. **我把手机的语言从法语改成了中文。** — I changed my phone's language from French to Chinese.
+44. **朋友正在输入中。** — My friend is typing.
+45. **点击可查看。** — Tap to view.
+46. **保存了你在聊天中发送的 Snap。** — Saved a Snap you sent in chat.
+47. **你对聊天内容进行了一次截屏！** — You took a screenshot of the chat!
+48. **这部手机怎么保存图片？** — How do I save pictures on this phone?
+49. **我稍后会回复您的邮件。** — I will reply to your email later.
+50. **那条路不长。** — That road isn't long.
+51. **这条裤子我穿太紧了。** — These trousers are too tight on me.
+52. **年轻人喜欢在脸书上发送信息给对方。** — Young people like to send Facebook messages to each other.
+53. **他家住在市中心。** — He lives in the city centre.
+54. **这个都市的中心就在这里。** — The centre of this city is right here.
+55. **他真是上知天文，下知地理。** — He is exceptionally knowledgeable about astronomy and geography.
+
+### Wording notes
+- 回复 is especially common for messages and emails; 回应 means respond/react; 回答 is especially common for answering questions.
+- 部 is the measure word in 这部手机; 条 is the measure word in 那条路 and 这条裤子.
+- 聊得很开心 uses 得 to describe how the chatting takes place. Do not confuse 得 with 的 or 地.
+- The screenshot dictionary's glosses are not always natural full expressions. For example, 回家回复 is not a phrase to memorise as “reply when you go home”; treat 回家 and 回复 as separate items unless context joins them.
