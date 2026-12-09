@@ -46,3 +46,8 @@ The aim is usable Mandarin, not memorising disconnected word lists.
 The learner has completed the first six foundation lessons and begun Lesson 7 on everyday routines and narrating a day. The latest completed assessment in Lesson 6 was 3/3. Lesson 7's first translation attempt was structurally sound, with a small improvement to time-expression placement and sentence punctuation.
 
 This is a learning archive, not a product specification.
+
+
+## New reading challenge — 9 December 2026
+
+- [Passage 3: 手机里的中文世界](reading/reading-practice.md#passage-3--手机里的中文世界-9-december-2026) — a cumulative story using learned Mandarin, recent phone-interface vocabulary, and a small set of clearly glossed bridge words. Try the Hanzi before consulting the pinyin or English sense-check.
