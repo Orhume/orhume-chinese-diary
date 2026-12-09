@@ -491,3 +491,56 @@ Pinyin: Wǒ fēicháng rènzhēn de duìdài Zhōngwén xuéxí, yīnwèi wǒ zh
 English: I take learning Chinese very seriously because I genuinely want to speak fluent Chinese. More precisely, I want to express my thoughts in Chinese more naturally and effectively.
 
 This separates the clarification into a new sentence for readability. The original is still grammatically understandable. “更高效地” is correct if the emphasis is efficiency; “更有效地” is closer to effective communication, while “更自如地” captures ease and fluency.
+
+
+## 22. Phone-interface language and screenshot vocabulary (9 December 2026)
+
+### Verb + 中 — an action currently in progress
+- 输入中 (shūrù zhōng) — currently inputting/typing.
+- 中 here means “in the middle of / during”. It is a compact interface-style status label.
+- Compare: 输入 = input; 输入中 = currently inputting; 已输入 = already entered (context-dependent).
+
+### 回复, 回应, 回答
+- 回复: reply to a message, email, or communication.
+- 回应: respond/react to something; often foregrounds the response.
+- 回答: answer a question or provide an answer.
+They overlap, but their typical objects and emphasis differ.
+
+### 点击可查看 — instruction + possibility
+- 点击 = click/tap.
+- 可 = can/may; indicates possibility or permission.
+- 查看 = view/inspect.
+The interface phrase means “Tap/click to view.” 可 is concise and slightly formal/system-like.
+
+### 这部手机 — measure word 部
+部 is used as a measure word for films and some devices/works. In 这部手机, it classifies 手机. Compare 一部电影 (a film) and 一部手机 (a phone).
+
+### 条 as a measure word
+条 is used with long, narrow things and certain routes/items:
+- 那条路不长。— That road isn't long.
+- 这条裤子太紧了。— These trousers are too tight.
+
+### Verb + 得 + description
+得 (de) links an action to a description of how it is performed:
+- 聊得很开心 — chat happily / have a happy chat.
+This is different from 的 (de), which links a modifier to a noun, and 地 (de), which marks an adverbial manner phrase before a verb. These three are pronounced alike but have different grammatical jobs.
+
+### Screenshot sentence
+你对聊天内容进行了一次截屏！ — You took a screenshot of the chat!
+- 对 + object + 进行 + action is a formal pattern meaning to carry out an action concerning an object.
+- 一次 counts one occurrence of an action; 次 is a measure word for occurrences.
+- 截屏 means screen capture/screenshot.
+A more conversational alternative is: 你截了聊天的图！
+
+### Useful interface expressions from the screenshots
+- 保存了你在聊天中发送的 Snap — Saved a Snap you sent in chat.
+- 点击可查看 — Tap to view.
+- 你对聊天内容进行了一次截屏！ — You took a screenshot of the chat!
+- 这部手机怎么保存图片？ — How do I save pictures on this phone?
+- 通知中心 — notification centre.
+
+### Important character/word distinctions
+- 信息 is a compound meaning information/message. The individual characters 信 and 息 have other meanings, but learn 信息 as a whole word.
+- 回复 and 复 are not interchangeable as standalone characters; 回复 is the word for reply.
+- 覆 (cover/overturn) is a different character from 复 (return/repeat), despite sharing the pronunciation fù.
+- 影片 can mean film/movie and, in some regional usage, video; 视频 is a common general term for video.
