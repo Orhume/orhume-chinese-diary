@@ -547,3 +547,29 @@ Some of these words have several grammatical functions; the table gives the use 
 - 只 has two common functions: “only” as an adverb, and a measure word for many animals (e.g. 一只鸟).
 - Some words overlap with existing entries (e.g. 继续, 智慧, 而且, 自己, 门, 水); retain one cumulative entry rather than treating repeats as new vocabulary.
 - This list records words surfaced by vidIQ's AI video analysis; it is not yet a verified exhaustive transcript vocabulary list. Recheck uncertain items against the audio before treating them as exact quotations.
+
+
+## Vocabulary added — 11 December 2026 (INSIDE Part 1: identity and location)
+
+### Pronouns and question words
+| Hanzi | Pinyin | Meaning |
+|---|---|---|
+| 谁 | shéi | who |
+| 哪儿 | nǎr | where (common spoken form) |
+| 哪里 | nǎlǐ | where |
+| 他 | tā | he; him |
+| 她 | tā | she; her |
+
+### Adverbs and limiting words
+| Hanzi | Pinyin | Meaning |
+|---|---|---|
+| 只 | zhǐ | only |
+| 也 | yě | also; too |
+
+### Location words and demonstratives
+| Hanzi | Pinyin | Meaning |
+|---|---|---|
+| 这里 | zhèlǐ | here |
+| 那里 | nàlǐ | there |
+| 哪 | nǎ | which; forms 哪儿 / 哪里 for “where” |
+| 儿 | r | 儿化 suffix in 哪儿; not usually translated separately |
