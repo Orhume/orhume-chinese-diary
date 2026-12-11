@@ -374,3 +374,65 @@ Some of these words have several grammatical functions; the table gives the use 
 - 影片 is film/movie and is also used for video in some regional usage; 视频 is a common general word for video.
 - The dictionary's machine translation for 回家回复 should not be memorised as a fixed phrase. Read 回家 and 回复 as separate useful items unless a full sentence supplies the relationship.
 - 这部手机 uses 部 as a measure word; 公用电话 is a public telephone, not a general word for phone.
+
+
+## Vocabulary added — 11 December 2026 (daily actions and phone keyboard)
+
+### Nouns and noun phrases
+| Hanzi | Pinyin | Meaning |
+|---|---|---|
+| 脸 | liǎn | face |
+| 手 | shǒu | hand |
+| 手机 | shǒujī | mobile phone |
+| 键盘 | jiànpán | keyboard |
+| 中文键盘 | Zhōngwén jiànpán | Chinese keyboard/input keyboard |
+| 字 | zì | written character; word in compounds |
+| 衣服 | yīfu | clothes |
+
+### Verbs and verb phrases
+| Hanzi | Pinyin | Meaning |
+|---|---|---|
+| 洗脸 | xǐ liǎn | wash one's face |
+| 洗把脸 | xǐ bǎ liǎn | wash one's face (colloquial expression) |
+| 洗手 | xǐ shǒu | wash one's hands |
+| 洗澡 | xǐzǎo | bathe; take a shower |
+| 吃饭 | chīfàn | eat; have a meal |
+| 穿 | chuān | wear; put on |
+| 找 | zhǎo | look for; find |
+| 拿 | ná | take; hold; pick up |
+| 拿起 | ná qǐ | pick up; lift |
+| 带上 | dài shàng | bring/take along |
+| 添加 | tiānjiā | add; add in |
+| 打字 | dǎ zì | type; typing |
+| 写字 | xiě zì | write characters |
+| 对待 | duìdài | treat; approach |
+
+### Adverbs, conjunctions, and sequencing words
+| Hanzi | Pinyin | Meaning / use |
+|---|---|---|
+| 先 | xiān | first; beforehand |
+| 然后 | ránhòu | then; afterwards |
+| 后来 | hòulái | later; subsequently, often in narratives |
+| 再 | zài | then/afterwards; again, depending on context |
+| 还是 | háishi | still; nevertheless; or (in questions, depending on context) |
+| 清楚 | qīngchu | clear; clearly in some constructions |
+| 不错 | búcuò | pretty good; not bad |
+
+### Grammar / useful constructions
+| Expression | Pinyin | Meaning / use |
+|---|---|---|
+| 想先 + verb | xiǎng xiān… | want to do something first |
+| 先……然后…… | xiān……ránhòu…… | first…then… |
+| 想让 + person + 帮我 + action | xiǎng ràng…bāng wǒ… | want someone to help me do something |
+| 把 + object + 拿上 | bǎ…ná shàng | take an object along |
+| Verb + 得 + description | …de… | describe how an action is performed |
+| 清楚地 + verb | qīngchu de… | do something clearly; 地 marks manner before the verb |
+
+### Distinctions
+- 洗脸 / 洗把脸 = wash one's face; 洗手 = wash one's hands; 洗澡 = bathe/take a shower.
+- 洗把脸 is colloquial; 把 here is not the 把-construction marker.
+- 拿起手机 = pick up the phone; 带上手机 = bring the phone along; 拿上手机 = take the phone with you.
+- 先 means first; 想 means want. 想先 + verb means want to do something first.
+- 打字 means type; 写字 means write characters by hand or write characters generally.
+- 会 means know how to / be able to; 不能 expresses inability, while 不可以 often expresses prohibition/not being allowed.
+- 清楚地表达想法 = express thoughts clearly; 表达得很清楚 = express something clearly. 地 precedes the verb phrase; 得 follows the verb.
