@@ -604,3 +604,111 @@ The learner correctly produced: 现在我中文写得很好，但我还想进步
 - 的 links the possessive/modifying phrase to the noun.
 - 所有 = all.
 - 自己的所有想法 = all of one's own thoughts.
+
+
+## 24. Grammar from INSIDE gameplay videos — Parts 1, 2 and 5 (11 December 2026)
+
+The following structures were identified in vidIQ's timestamped video analyses. They are useful listening targets, but the analyses were AI-generated rather than caption-backed transcripts. Replay the cited moments before treating every quoted line as definitive.
+
+### 不知道 + question word / clause
+- 我不知道我是谁。— I don't know who I am.
+- 我也不知道我在哪儿。— I also don't know where I am.
+- 不知道 = do not know. Question words such as 谁 (who) and 哪儿 (where) can appear inside an indirect question without 吗.
+- 也 links a parallel additional statement: “also”.
+
+### 只知道…… — only know that…
+- 我只知道，我是一个小男孩。— I only know that I'm a little boy.
+- 只 narrows the statement to “only”; it appears before the verb 知道.
+
+### 必须 / 可以 / 最好 / 别 — obligation, ability, advice and prohibition
+- 我必须往前跑。— I must run forward.
+- 我可以跳。— I can jump.
+- 我最好别让他们发现。— I'd better not let them spot me.
+- 必须 expresses strong necessity; 可以 expresses permission/possibility/ability; 最好 gives advice (“had better”); 别 + verb tells someone not to do something.
+
+### Directional complements: 往前, 到……上, 上来, 出来, 进去, 下去, 过去
+- 往前跑 — run forward; 往 marks direction toward a point.
+- 跳到这个木头上 — jump onto this log. 到 marks reaching a destination; 上 specifies the resulting position.
+- 爬上来 — climb up toward the speaker/reference point.
+- 从潜水艇里出来 — come out from inside the submarine.
+- 从这个门里进去 — go in through/inside this door.
+- 掉下去 — fall down and away from the reference point.
+- 扔过去 — throw across/over to a point away from the speaker.
+- Directional complements encode the path and often the direction relative to a speaker/reference point. 来 generally points toward that point; 去 points away.
+
+### Result complements: 听见, 听错, 找到, 抓住, 打开, 排成
+- 他们听见我了。— They heard me. 见 indicates successful perception.
+- 你们听错了。— You heard wrong. 错 marks an incorrect result.
+- 找到 = search/find and successfully locate; 到 marks the achieved result.
+- 抓住 = grab and secure/hold; 住 suggests the action is secured or maintained.
+- 打开 = open; 开 indicates the resulting open state.
+- 排成了一队 = formed themselves into a line. 成 marks the resulting formation/state.
+
+### 把 + object + verb + result/direction
+- 把它推到墙下。— Push it to/under the wall.
+- Pattern: subject + 把 + object + verb + result/directional phrase.
+- 把 presents the object as the thing being acted on; the verb phrase tells what is done to it and the resulting position/state.
+- This is a different use of 把 from the colloquial expression 洗把脸 in the earlier notes.
+
+### 还在 + verb / 正在-like ongoing meaning
+- 雨还在下。— It is still raining.
+- 还在 + verb means an action/state is still continuing. Compare the earlier interface pattern 输入中 (“currently inputting”).
+
+### Verb + 得 + degree/complement
+- 雨下得很大。— It is raining heavily.
+- Verb + 得 + description evaluates how the action happens or to what degree. Here 下雨 is expressed as 雨下, followed by 得很大.
+- Contrast 地 before a verb (manner adverb) with 得 after a verb (performance/result description).
+
+### 从……里…… — from inside…
+- 从潜水艇里出来 — come out from inside the submarine.
+- 从这个门里进去 — go in through this door.
+- 从 introduces the starting point/source; 里 identifies the interior; the directional verb completes the movement.
+
+### 再也不……了 — never…again / no longer…
+- 我再也不想在水里待着了。— I never want to stay in the water again.
+- 再也不 + verb/adjective + 了 expresses a strong “never again / no longer” stance. The final 了 marks the changed/final state or attitude, not a simple past tense.
+
+### 要 + verb / 要……了
+- 我们要从这个门里进去。— We need to go in through this door.
+- 我们要开始工作了。— We're about to start working / we need to start working now (context determines the nuance).
+- 要 can express intention/necessity; with a following 了 it can signal an imminent or newly relevant action/state.
+
+### 别 + verb and 不要 + verb
+- 别担心。— Don't worry.
+- 不要掉下去！— Don't fall!
+- Both are negative commands. 别 is common and concise in conversation; 不要 is explicit and emphatic.
+
+### 需要 + object/action
+- 刚才那个门需要四个人打开。— That door just now required four people to open it.
+- 需要 expresses need/requirement; the required action can follow directly.
+
+### 是……还是…… — choice between alternatives
+- 你是睡着了，还是死了？— Are you asleep, or are you dead?
+- 是……还是…… frames alternatives: “is it A or B?”
+
+### 一共 + quantity / number + measure word
+- 一共有三层。— There are three floors in total.
+- 一共 means altogether/in total. Use a number + measure word for countable items: 三层, 四个人, 一只鸟.
+
+### Measure words in context
+- 一个门 / 一个人 / 一个电梯: 个 is a general measure word (though more specific alternatives may be natural for some nouns).
+- 四个人: 人 is counted with 个.
+- 一只鸟: 只 is the measure word for this animal.
+- 三层: 层 counts floors/levels.
+
+### 终于 + verb / state
+- 我终于上岸了。— I finally got ashore.
+- 我终于找到你们了。— I finally found you.
+- 终于 marks the eventual achievement of something after waiting, difficulty or effort.
+
+### Clarifying/correcting yourself: 不是……是……
+- 哦，不是推，是拉。— Oh, not push; pull.
+- 不是 A，是 B corrects or replaces an earlier identification: “not A, but B.”
+
+### Caution: 被 passive and transcript uncertainty
+- 我被拖走了！ was reported at 28:30 in Part 2. 被 marks a passive construction: the subject receives the action.
+- Treat this particular line as a replay target; the AI analysis may have mistaken the speaker or timing. Do not infer that every 被 phrase is always negative.
+
+### Part 5 transcript-quality flags
+- The AI analysis rendered one line as 我终于找到你们这里有几个人, which is not a reliable complete sentence as written. A likely intended segmentation is two separate clauses (e.g. 我终于找到你们了！这里有几个人？), but this must be checked against the audio before being recorded as an exact quote.
+- Some lines were supplied in romanised form first and then converted to Hanzi. Verify them against the actual spoken audio; do not memorise uncertain segmentation as canonical Mandarin.
