@@ -94,3 +94,31 @@ Next practice: explain the difference between 高效地 and 有效地, then crea
 Assessment record update — 9 December 2026:
 - Screenshot vocabulary mini-quiz: 4/4 correct. The learner correctly identified 回复 for replying to an email/message, 条 as a measure word, 输入中 as currently entering text, and 通知中心 as notification centre.
 - The new story passage is assigned for reading comprehension; do not mark its vocabulary or grammar mastered until the learner attempts the questions.
+
+
+## 2026-12-11 — Everyday actions, phone keyboard, and expressing ability
+
+| Topic | First learned | Status | Evidence / next action |
+|---|---|---|---|
+| 洗脸 / 洗把脸 / 洗手 / 洗澡 | 11 Dec 2026 | Introduced | Reuse in a morning/evening routine; distinguish face, hands, and shower |
+| 先……然后…… | 11 Dec 2026 | Practised | Learner produced 我先洗手，然后吃饭 |
+| 想先 + verb | 11 Dec 2026 | Introduced | Reuse to express wanting to do one action first |
+| 后来 vs 然后 vs 再 | 11 Dec 2026 | Introduced | Revisit narrative time versus step-by-step sequence |
+| 拿上 / 拿起 / 带上 | 11 Dec 2026 | Introduced | Practise take along versus pick up |
+| 想让 + person + 帮 + person + action | 11 Dec 2026 | Introduced | Learner clarified and formed request for help adding a keyboard |
+| 添加中文键盘 | 11 Dec 2026 | Completed action | Learner successfully added 拼音－全键盘 on iPhone |
+| 打字 vs 写字 | 11 Dec 2026 | Introduced | Learner correctly interpreted a sentence contrasting typing and journaling |
+| Verb + 得 + description | 11 Dec 2026 | Practised | Learner independently produced 中文写得很好 |
+| 地 vs 得 in manner/result descriptions | 11 Dec 2026 | Introduced; needs review | Resume with 清楚地表达 vs 表达得很清楚 |
+| 会 vs 不能 vs 不可以 | 11 Dec 2026 | Introduced | Revisit ability versus prohibition in the postponed sentence |
+| 自己的所有想法 | 11 Dec 2026 | Introduced | Reconstruct the phrase in an original sentence |
+
+### Evidence from this session
+- Learner added the Chinese Pinyin full keyboard successfully.
+- Correctly produced 我添加了中文键盘！ and 今天我很开心，因为我可以用中文打字了。
+- Correctly translated 我每天用手机打字，也用中文写日记。
+- Independently produced 现在我中文写得很好，但我还想进步, correctly using 得 after 写.
+- The sentence about being unable to express all thoughts clearly was explicitly postponed; do not mark it mastered.
+
+### Next session checkpoint
+Resume: **现在我中文写得不错，但是我还是不能清楚地表达自己的所有想法。** Have the learner reconstruct the ending and explain 地 versus 得 before moving on.
