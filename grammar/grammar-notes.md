@@ -712,3 +712,39 @@ The following structures were identified in vidIQ's timestamped video analyses. 
 ### Part 5 transcript-quality flags
 - The AI analysis rendered one line as 我终于找到你们这里有几个人, which is not a reliable complete sentence as written. A likely intended segmentation is two separate clauses (e.g. 我终于找到你们了！这里有几个人？), but this must be checked against the audio before being recorded as an exact quote.
 - Some lines were supplied in romanised form first and then converted to Hanzi. Verify them against the actual spoken audio; do not memorise uncertain segmentation as canonical Mandarin.
+
+
+## 2026-12-11 — INSIDE Part 1: identity and location
+
+### Embedded questions with 谁 / 哪儿 / 哪里
+A question word can remain inside a larger statement. The embedded clause keeps the question word, but does not take the question particle 吗.
+
+- 你是谁？ — Who are you?
+- 我不知道你是谁。 — I don't know who you are.
+- 你在哪儿？ — Where are you?
+- 我不知道我在哪儿。 — I don't know where I am.
+- 我知道他在哪里。 — I know where he is.
+
+Pattern:
+**主句 + embedded question clause**
+- 我不知道 + 我是谁。
+- 我知道 + 他在哪里。
+
+### 哪儿 / 哪里 versus 那儿 / 那里
+- 哪儿 / 哪里 = where (question word).
+- 那儿 / 那里 = there (demonstrative location).
+The learner's typed 哪人 was corrected: 人 means person; 里 means inside/in. Both 哪儿 and 哪里 are natural ways to say “where”.
+
+### 也 and 只 placement
+Both appear before the verb phrase they modify in these examples:
+- 我也不知道。 — I also don't know.
+- 我只知道。 — I only know.
+In the target line 我只知道，我是一个小男孩, 只 limits 知道 (“only know”).
+
+### 在 + location
+在 before a location expresses where someone/something is:
+- 我在这里。 — I am here.
+- 他在那里。 — He is there.
+- 我不知道我在哪儿。 — I don't know where I am.
+
+The learner independently produced 我不知道我在哪儿，我只知道我在这里 correctly. Record this as successful sentence-level production; continue to revisit the component patterns in varied contexts before marking them mastered.
