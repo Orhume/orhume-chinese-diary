@@ -544,3 +544,63 @@ A more conversational alternative is: 你截了聊天的图！
 - 回复 and 复 are not interchangeable as standalone characters; 回复 is the word for reply.
 - 覆 (cover/overturn) is a different character from 复 (return/repeat), despite sharing the pronunciation fù.
 - 影片 can mean film/movie and, in some regional usage, video; 视频 is a common general term for video.
+
+
+## 23. Everyday actions, sequencing, and phone input (11 December 2026)
+
+### 洗脸, 洗手, 洗澡
+- 洗脸 (xǐ liǎn) = wash one's face.
+- 洗把脸 (xǐ bǎ liǎn) = wash one's face; colloquial. 把 here is a measure-like element in the expression, not the grammatical 把-construction marker.
+- 洗手 (xǐ shǒu) = wash one's hands; the standard everyday expression.
+- 洗澡 (xǐzǎo) = bathe/take a shower. 洗个澡 is a natural conversational form.
+
+### 先……然后…… and 想先……
+- 先 = first; 然后 = then/afterwards.
+- 我先洗手，然后吃饭。— I'll wash my hands first, then eat.
+- 我想先洗手，然后吃饭。— I want to wash my hands first, then eat.
+- 想先 + verb means “want to do something first.” Do not insert 想 after 先: 想先洗手, not 先想洗手, when the intended meaning is “want to wash hands first.”
+- 后来 often introduces something that happened later in a narrative; 然后 and 再 are usually more suitable for sequencing steps in a routine.
+
+### 拿上, 拿起, 带上
+- 拿手机 = take/hold the phone (general).
+- 拿起手机 = pick up/lift the phone.
+- 拿上手机 / 把手机拿上 = take the phone along.
+- 带上手机 = bring/take the phone with you; 带 highlights bringing something along.
+
+### 想让 + person + 帮 + person + action
+我想让你帮我在手机上添加中文键盘。— I want you to help me add a Chinese keyboard to my phone.
+- 想 = want.
+- 让你 = have/ask you to.
+- 帮我 = help me.
+- 在手机上 = on the phone; 在 + place + 上 marks location/context.
+- 添加中文键盘 = add a Chinese keyboard.
+
+### 打字 and 写字
+- 打字 = type; 打字 can refer to typing using a keyboard or device.
+- 写字 = write characters; often handwriting or writing characters generally.
+- 用中文打字 = type in Chinese.
+- 我可以用中文打字了。— I can now type in Chinese. 了 marks the newly reached state/ability in this context.
+- 我添加了中文键盘！— I added a Chinese keyboard! 了 marks the completed action.
+
+### Verb + 得 + description
+The learner correctly produced: 现在我中文写得很好，但我还想进步。— I write Chinese very well now, but I still want to improve.
+- 中文写得很好: 中文 is the language/skill being described; 写 is the verb; 得 introduces the description of how well the writing is done; 很好 describes the performance.
+- Optional 了: 现在我中文写得很好了，但我还想进步。 Here 了 highlights a changed/current state (“now I write Chinese well”).
+
+### 地 versus 得 in expressing thoughts
+- 清楚地表达自己的想法 = express one's thoughts clearly. 地 marks a manner phrase before the verb.
+- 表达得很清楚 = express something clearly. 得 follows the verb and introduces its performance description.
+- Compare: 我想清楚地表达自己的想法。 / 我表达得很清楚。
+- Do not confuse 地 (before verb) with 得 (after verb) or 的 (modifier before a noun), even though all are pronounced de.
+
+### 会, 不能, 不可以
+- 会 can mean know how to / have learned the skill or be able to.
+- 不能 often expresses inability or that something cannot be done.
+- 不可以 often expresses prohibition or lack of permission (“must not / not allowed”), though context matters.
+- In “I still cannot express all my thoughts clearly,” 不能 is the appropriate choice for the intended current limitation.
+
+### 自己的所有想法
+- 自己 = oneself / one's own.
+- 的 links the possessive/modifying phrase to the noun.
+- 所有 = all.
+- 自己的所有想法 = all of one's own thoughts.
