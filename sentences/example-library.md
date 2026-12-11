@@ -248,3 +248,19 @@ The following examples are taken from vidIQ's AI-generated timestamped analyses.
 - Part 5 was returned with romanised Mandarin converted into Hanzi by the analysis. The segmentation of a few lines may be imperfect.
 - One Part 5 line was rendered as 我终于找到你们这里有几个人. Do not memorise it as written; likely separate clauses, but replay is required.
 - Part 2's 被拖走了 and Part 5's grab/cage lines should be replayed to confirm speaker, wording and timing.
+
+
+## 2026-12-11 — INSIDE Part 1: identity and location
+
+1. **我不知道我是谁。** — I don't know who I am.
+2. **我也不知道我在哪儿。** — I also don't know where I am.
+3. **我只知道，我是一个小男孩。** — I only know that I'm a little boy.
+4. **我不知道我在哪儿。** — I don't know where I am.
+5. **我知道他在哪里。** — I know where he is.
+6. **但是我不知道她在哪里。** — But I don't know where she is.
+7. **我在这里。** — I am here.
+8. **他在那里。** — He is there.
+9. **我不知道我在哪儿，我只知道我在这里。** — I don't know where I am; I only know that I'm here.
+
+### Learner production and assessment
+The learner independently produced sentence 9 correctly from an English prompt. This demonstrates successful use in this exercise of an embedded location question, 只 + 知道, and 在 + location.
