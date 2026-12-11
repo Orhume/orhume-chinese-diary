@@ -142,3 +142,56 @@ The learner explicitly asked to return to this sentence later. Do not treat it a
 
 ## Next session
 Resume the postponed sentence about expressing one's thoughts clearly. Keep the attempt → correction → explanation → reuse cycle, and do not move on until the learner understands 地 versus 得 in the two relevant constructions.
+
+
+## INSIDE Part 1 — Theme 1: identity and location
+
+The lesson was deliberately taught by grouping language patterns rather than analysing the gameplay sentence by sentence. The learner explicitly requested a sustainable pace and manageable cognitive load.
+
+### Target language grouped by function
+
+**Identity and embedded questions**
+- **我不知道我是谁。** (*Wǒ bù zhīdào wǒ shì shéi.*) — I don't know who I am.
+- Structure: 我不知道 + embedded question clause 我是谁. An embedded question does not take 吗.
+- Contrast: 你是谁？ (Who are you?) / 我不知道你是谁。 (I don't know who you are.)
+
+**Location and embedded questions**
+- **我不知道我在哪儿。** (*Wǒ bù zhīdào wǒ zài nǎr.*) — I don't know where I am.
+- **我知道他在哪里。** — I know where he is.
+- **但是我不知道她在哪里。** — But I don't know where she is.
+- 哪儿 and 哪里 both mean “where”. 那儿 / 那里 mean “there”. The learner once typed 哪人 by mistake; 人 means person, while 里 means inside/in.
+
+**Adding information and limiting knowledge**
+- **我也不知道我在哪儿。** — I also don't know where I am.
+- 也 (yě) = also/too; it appears before the verb phrase it modifies.
+- **我只知道，我是一个小男孩。** — I only know that I'm a little boy.
+- 只 (zhǐ) = only; it appears before 知道 here.
+
+**Demonstrative location**
+- 这里 (zhèlǐ) = here.
+- 那里 (nàlǐ) = there.
+- 在 + location expresses being at/in a place.
+
+### Learner's independent production
+
+Prompt: “I don't know where I am. I only know that I'm here.”
+
+Learner produced:
+- **我不知道我在哪儿，我只知道我在这里。**
+- *Wǒ bù zhīdào wǒ zài nǎr, wǒ zhǐ zhīdào wǒ zài zhèlǐ.*
+- “I don't know where I am; I only know that I'm here.”
+
+Assessment: Correct. The learner accurately used the embedded location question, 只 before 知道, and 在 + 这里. This is evidence of successful production in this exercise, not proof of broad mastery of every embedded question or location expression.
+
+### Pacing and teaching decision
+
+The learner explicitly rejected a sentence-by-sentence video lesson and reminded the tutor to account for fatigue and human cognitive load. Future video lessons should:
+1. group selected language by communicative function and reusable grammar;
+2. prioritise high-value patterns over exhaustive line analysis;
+3. introduce a small amount of new material per session;
+4. alternate explanation, listening, retrieval and production;
+5. stop or switch to lighter review when the learner is tired.
+Do not turn every selected video line into an exercise. The tutor should manage lesson scope and cognitive load.
+
+### Next step
+Continue with the next useful Part 1 language group (ability, necessity and advice: 可以、必须、最好、别), but introduce only a small subset and practise it in context. Do not resume sentence-by-sentence analysis.
