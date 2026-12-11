@@ -436,3 +436,114 @@ Some of these words have several grammatical functions; the table gives the use 
 - 打字 means type; 写字 means write characters by hand or write characters generally.
 - 会 means know how to / be able to; 不能 expresses inability, while 不可以 often expresses prohibition/not being allowed.
 - 清楚地表达想法 = express thoughts clearly; 表达得很清楚 = express something clearly. 地 precedes the verb phrase; 得 follows the verb.
+
+
+## Vocabulary added — 11 December 2026 (INSIDE gameplay videos, Parts 1, 2 and 5)
+
+### Nouns and noun phrases
+| Hanzi | Pinyin | Meaning |
+|---|---|---|
+| 木头 | mùtou | wood; log |
+| 木板 | mùbǎn | wooden board; plank |
+| 冰箱 | bīngxiāng | refrigerator |
+| 墙 | qiáng | wall |
+| 水 | shuǐ | water |
+| 狗 | gǒu | dog |
+| 潜水艇 | qiánshuǐtǐng | submarine |
+| 岸 | àn | shore; bank |
+| 门 | mén | door; gate |
+| 声音 | shēngyīn | sound; noise |
+| 电梯 | diàntī | elevator; lift |
+| 楼层 | lóucéng | floor; storey |
+| 笼子 | lóngzi | cage |
+| 曲柄 | qūbǐng | crank; crank handle |
+| 绳子 | shéngzi | rope |
+| 窗户 | chuānghu | window |
+| 帽子 | màozi | hat; cap |
+| 脑袋 | nǎodai | head; colloquial |
+| 智慧 | zhìhuì | wisdom |
+| 小鸡 | xiǎojī | chick |
+| 猪 | zhū | pig |
+| 鸟 | niǎo | bird |
+| 木板 | mùbǎn | plank; board |
+
+### Verbs and action expressions
+| Hanzi | Pinyin | Meaning |
+|---|---|---|
+| 知道 | zhīdào | know |
+| 往前 | wǎng qián | forwards; toward the front |
+| 跑 | pǎo | run |
+| 跳 | tiào | jump |
+| 推 | tuī | push |
+| 拉 | lā | pull |
+| 藏 | cáng | hide; conceal |
+| 躲 | duǒ | hide; dodge; take cover |
+| 游泳 | yóuyǒng | swim |
+| 爬 | pá | climb; crawl |
+| 翻过 | fān guò | climb/vault over; get over |
+| 发现 | fāxiàn | discover; notice; spot |
+| 听见 | tīngjiàn | hear; hear successfully |
+| 听错 | tīngcuò | hear incorrectly; mishear |
+| 试一试 | shì yi shì | give it a try |
+| 继续 | jìxù | continue; keep doing |
+| 启动 | qǐdòng | start up; activate |
+| 断 | duàn | break; snap; be broken |
+| 开始 | kāishǐ | begin; start |
+| 走 | zǒu | walk; go |
+| 告别 | gàobié | say goodbye; bid farewell |
+| 打开 | dǎkāi | open; turn on (depending on object) |
+| 排成 | páichéng | form into; line up as |
+| 掉下去 | diào xiàqù | fall down; drop down and away |
+| 拖走 | tuōzǒu | drag away |
+| 出来 | chūlái | come out; emerge |
+| 上岸 | shàng àn | go ashore; reach land |
+| 进去 | jìnqù | go in; enter (away from speaker/reference point) |
+| 放出来 | fàng chūlái | let/release someone out |
+| 担心 | dānxīn | worry; be worried |
+| 听到 | tīngdào | hear; hear/notice a sound |
+| 找到 | zhǎodào | find; locate successfully |
+| 扔 | rēng | throw |
+| 扔过去 | rēng guòqù | throw over/across (away from speaker) |
+| 重新 | chóngxīn | again; anew; afresh |
+| 抓住 | zhuāzhù | grab; hold on to |
+| 活着 | huózhe | be alive; remain alive |
+| 醒一醒 | xǐng yi xǐng | wake up; come round |
+| 睡着 | shuìzháo | fall asleep; be asleep |
+| 挑战 | tiǎozhàn | challenge; to challenge |
+
+### Descriptive words and useful modifiers
+| Hanzi | Pinyin | Meaning |
+|---|---|---|
+| 旧 | jiù | old; used |
+| 小心 | xiǎoxīn | careful; cautiously |
+| 最高 | zuìgāo | highest; tallest |
+| 死 | sǐ | dead; to die |
+| 最好 | zuì hǎo | had better; it would be best |
+| 必须 | bìxū | must; have to |
+| 终于 | zhōngyú | finally; at last |
+| 刚才 | gāngcái | just now; a moment ago |
+| 更多 | gèng duō | more; a greater number of |
+| 再也不 | zài yě bù | never again; no longer ever |
+
+### Other useful words and expressions
+| Hanzi | Pinyin | Meaning / use |
+|---|---|---|
+| 因为 | yīnwèi | because |
+| 但是 / 但 | dànshì / dàn | but; however |
+| 只 | zhǐ | only; also a measure word for some animals |
+| 怎么 | zěnme | how; how come/why (context-dependent) |
+| 还在 | hái zài | still; still in the middle of doing something |
+| 而且 | érqiě | moreover; and what's more |
+| 自己 | zìjǐ | oneself; by oneself |
+| 前面 | qiánmiàn | ahead; in front |
+| 里面 | lǐmiàn | inside |
+| 一共 | yígòng | altogether; in total |
+| 一队 | yí duì | a line; a team/group (depending on context) |
+| 再见 | zàijiàn | goodbye; see you again |
+| 好吗 | hǎo ma | okay?; all right? |
+
+### Notes
+- Several entries are compounds or directional/resultative expressions. Learn the whole expression first, then study its parts.
+- 只 has two common functions: “only” as an adverb, and a measure word for many animals (e.g. 一只鸟).
+- Some words overlap with existing entries (e.g. 继续, 智慧, 而且, 自己, 门, 水); retain one cumulative entry rather than treating repeats as new vocabulary.
+- This list records words surfaced by vidIQ's AI video analysis; it is not yet a verified exhaustive transcript vocabulary list. Recheck uncertain items against the audio before treating them as exact quotations.
