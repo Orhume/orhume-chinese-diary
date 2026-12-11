@@ -148,3 +148,23 @@ Resume: **现在我中文写得不错，但是我还是不能清楚地表达自�
 - vidIQ video-watch analysis completed for Part 1 (yUsGjJ8gZIQ), Part 2 (SpCiYC5NDTk), and Part 5 (O5VTdP-78xM); 25 credits were used per video (75 total).
 - The tool produced timestamped scene analyses and Mandarin lines, but the earlier transcript check found no Chinese captions for Parts 1 and 2 and only English translation captions for Part 5. Therefore these lines are AI-extracted/recognised, not independently verified caption transcripts.
 - Do not mark vocabulary or grammar mastered merely because it was listed. Next step: replay selected timestamps, listen-and-repeat, then use a short quiz and original sentences.
+
+
+## 2026-12-11 — INSIDE Part 1: identity and location
+
+| Topic | First learned | Status | Evidence / next action |
+|---|---|---|---|
+| Embedded questions with 谁 | 11 Dec 2026 | Introduced | Reuse in a new statement; remember no 吗 inside the embedded clause |
+| Embedded location questions with 哪儿 / 哪里 | 11 Dec 2026 | Practised in one sentence | Learner correctly produced 我不知道我在哪儿; vary subject and context |
+| 哪儿 / 哪里 vs 那儿 / 那里 | 11 Dec 2026 | Introduced | Revisit the question-word vs demonstrative distinction |
+| 也 + verb phrase | 11 Dec 2026 | Introduced | Reuse in a parallel statement |
+| 只 + verb phrase | 11 Dec 2026 | Practised in one sentence | Learner correctly produced 我只知道 |
+| 在 + location | 11 Dec 2026 | Practised in one sentence | Learner correctly produced 我在这里 |
+| 这里 / 那里 | 11 Dec 2026 | Introduced | Reuse with different subjects |
+
+### Evidence
+- Correctly produced: **我不知道我在哪儿，我只知道我在这里。**
+- Do not mark all embedded questions or location expressions mastered based on one successful sentence.
+
+### Next lesson
+Continue with a small grouped lesson on ability, necessity and advice (可以、必须、最好、别), with manageable practice rather than sentence-by-sentence video analysis.
