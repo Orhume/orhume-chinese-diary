@@ -122,3 +122,29 @@ Assessment record update — 9 December 2026:
 
 ### Next session checkpoint
 Resume: **现在我中文写得不错，但是我还是不能清楚地表达自己的所有想法。** Have the learner reconstruct the ending and explain 地 versus 得 before moving on.
+
+
+## 2026-12-11 — INSIDE gameplay videos (Parts 1, 2 and 5)
+
+| Topic | First learned | Status | Evidence / next action |
+|---|---|---|---|
+| Game/action verbs: 跑、跳、推、拉、爬、游泳、扔 | 11 Dec 2026 | Introduced | Identify them by ear in the videos; make original commands |
+| Directional complements: 上来、出来、进去、下去、过去 | 11 Dec 2026 | Introduced | Contrast 来 vs 去 with a speaker/reference point |
+| Result complements: 听见、听错、找到、抓住、打开 | 11 Dec 2026 | Introduced | Explain what result each complement adds |
+| 把 + object + verb + result/direction | 11 Dec 2026 | Introduced | Rebuild 把它推到墙下 and make a new example |
+| 还在 + verb | 11 Dec 2026 | Introduced | Reuse 雨还在下 with another ongoing action |
+| Verb + 得 + description | 11 Dec 2026 | Introduced | Explain 雨下得很大 and compare with 地 |
+| 从……里……出来/进去 | 11 Dec 2026 | Introduced | Contrast starting point and movement direction |
+| 再也不……了 | 11 Dec 2026 | Introduced | Make a personal sentence about something never wanting to do again |
+| 别 / 不要 + verb | 11 Dec 2026 | Introduced | Practise negative commands and register difference |
+| 需要 + action | 11 Dec 2026 | Introduced | Describe what an object or task requires |
+| 是……还是…… | 11 Dec 2026 | Introduced | Form a choice question with two alternatives |
+| 一共 + number + measure word | 11 Dec 2026 | Introduced | Count floors, people and animals |
+| 终于 + verb | 11 Dec 2026 | Introduced | Describe an eventual achievement |
+| 不是 A，是 B | 11 Dec 2026 | Introduced | Practise correcting a mistaken action or identification |
+| 被 passive | 11 Dec 2026 | Needs audio verification | Replay Part 2 at 28:30 before treating line as exact |
+
+### Source and confidence note
+- vidIQ video-watch analysis completed for Part 1 (yUsGjJ8gZIQ), Part 2 (SpCiYC5NDTk), and Part 5 (O5VTdP-78xM); 25 credits were used per video (75 total).
+- The tool produced timestamped scene analyses and Mandarin lines, but the earlier transcript check found no Chinese captions for Parts 1 and 2 and only English translation captions for Part 5. Therefore these lines are AI-extracted/recognised, not independently verified caption transcripts.
+- Do not mark vocabulary or grammar mastered merely because it was listed. Next step: replay selected timestamps, listen-and-repeat, then use a short quiz and original sentences.
