@@ -58,3 +58,10 @@ This is a learning archive, not a product specification.
 - [Daily practice: actions, phone keyboard, and describing progress](journal/2026/2026-12-11-daily-practice.md) — sequencing everyday actions, taking a phone along, adding a Chinese Pinyin keyboard, 打字 versus 写字, and the verb + 得 construction.
 
 The learner successfully added the Pinyin full keyboard and independently wrote **现在我中文写得很好，但我还想进步。** The next checkpoint is the postponed sentence about expressing thoughts clearly, especially 地 versus 得.
+
+
+## Latest listening session — 11 December 2026
+
+- [INSIDE gameplay listening: Parts 1, 2 and 5](journal/2026/2026-12-11-inside-gameplay-parts-1-2-5.md) — timestamped Mandarin listening targets, game/action vocabulary, directional and result complements, 把, 得, passive 被, and other structures.
+
+**Source caution:** vidIQ generated the timestamped dialogue analysis because the videos did not provide usable Chinese captions. Treat quoted lines as listening targets requiring audio replay, not as a certified verbatim transcript. The next step is to replay selected moments and practise the structures before marking them mastered.
