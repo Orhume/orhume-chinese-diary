@@ -153,3 +153,29 @@ Note: Sentence 28 contains 了 and is included as an example of a completed meal
 - 部 is the measure word in 这部手机; 条 is the measure word in 那条路 and 这条裤子.
 - 聊得很开心 uses 得 to describe how the chatting takes place. Do not confuse 得 with 的 or 地.
 - The screenshot dictionary's glosses are not always natural full expressions. For example, 回家回复 is not a phrase to memorise as “reply when you go home”; treat 回家 and 回复 as separate items unless context joins them.
+
+
+## 2026-12-11 — Daily actions, phone keyboard, and expressing ability
+
+56. **我先去洗个澡，然后回来。** — I'll go take a shower first, then come back.
+57. **我先洗手，然后吃饭。** — I'll wash my hands first, then eat.
+58. **我想先洗手，然后吃饭。** — I want to wash my hands first, then eat.
+59. **把手机拿上。** — Take your phone with you.
+60. **拿起手机。** — Pick up the phone.
+61. **带上手机。** — Bring/take your phone along.
+62. **我想让你帮我在手机上添加中文键盘。** — I want you to help me add a Chinese keyboard to my phone.
+63. **我添加了中文键盘！** — I added a Chinese keyboard!
+64. **今天我很开心，因为我可以用中文打字了。** — I'm very happy today because I can now type in Chinese.
+65. **我每天用手机打字，也用中文写日记。** — I type on my phone every day, and I also write my diary in Chinese.
+66. **现在我中文写得很好，但我还想进步。** — I write Chinese very well now, but I still want to improve.
+67. **现在我中文写得很好了，但我还想进步。** — I write Chinese very well now, but I still want to improve (with 了 highlighting the changed/current state).
+68. **现在我中文说得好多了，因为我真的很认真地对待我的中文学习过程。** — I'm speaking Chinese much better now because I really take my Chinese-learning process seriously.
+69. **现在我中文写得不错，但是我还是不能清楚地表达自己的所有想法。** — I can write Chinese quite well now, but I still can't express all my thoughts clearly.
+
+### Learner wording and correction notes
+- Learner's pinyin attempt for taking a shower first and coming back was corrected to 洗个澡; 洗把脸 is for washing one's face.
+- Learner asked whether 洗把手 meant wash hands; clarified that 洗手 is the standard expression.
+- 先洗手 = wash hands first; 想先洗手 = want to wash hands first.
+- The learner correctly interpreted 我每天用手机打字，也用中文写日记.
+- The learner independently produced 现在我中文写得很好，但我还想进步, correctly using verb + 得 + description.
+- The sentence about expressing all thoughts clearly remains a model, not a learner-produced or mastered sentence; it was explicitly postponed for later review.
