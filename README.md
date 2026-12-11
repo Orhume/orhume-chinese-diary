@@ -51,3 +51,10 @@ This is a learning archive, not a product specification.
 ## New reading challenge — 9 December 2026
 
 - [Passage 3: 手机里的中文世界](reading/reading-practice.md#passage-3--手机里的中文世界-9-december-2026) — a cumulative story using learned Mandarin, recent phone-interface vocabulary, and a small set of clearly glossed bridge words. Try the Hanzi before consulting the pinyin or English sense-check.
+
+
+## Latest session — 11 December 2026
+
+- [Daily practice: actions, phone keyboard, and describing progress](journal/2026/2026-12-11-daily-practice.md) — sequencing everyday actions, taking a phone along, adding a Chinese Pinyin keyboard, 打字 versus 写字, and the verb + 得 construction.
+
+The learner successfully added the Pinyin full keyboard and independently wrote **现在我中文写得很好，但我还想进步。** The next checkpoint is the postponed sentence about expressing thoughts clearly, especially 地 versus 得.
