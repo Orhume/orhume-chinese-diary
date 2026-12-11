@@ -205,3 +205,127 @@ Try to answer these in English first, then attempt the Chinese if you can:
 
 Do not look at the English sense-check until you have made your first attempt.
 
+
+
+# Passage 4 — INSIDE: Gameplay Mandarin (Parts 1, 2 and 5)
+
+**Source transcript:** The learner supplied a 15-page PDF containing the Hanzi transcripts for INSIDE Parts 1, 2 and 5. The original transcript text is preserved in that PDF; this section is a reading guide and does not replace it. The transcript has no timestamps. Part 5 contains a repeated passage and a malformed/overlapped line, so those places still need checking against the video. Treat the supplied text as a working transcript, not a certified verbatim caption export.
+
+**Study method:** Read one communicative scene at a time while replaying the corresponding video. First understand the whole scene; then notice a small number of useful expressions. Do not attempt to memorise every line. Mark uncertain wording rather than guessing.
+
+## Theme A — Identity, location and uncertainty (Part 1)
+
+### Hanzi
+我不知道我是谁，我也不知道我在哪儿。我只知道，我是一个小男孩。  
+我不知道前面有什么危险，什么在等着我。
+
+### Pinyin
+Wǒ bù zhīdào wǒ shì shéi, wǒ yě bù zhīdào wǒ zài nǎr. Wǒ zhǐ zhīdào, wǒ shì yí ge xiǎo nánhái.  
+Wǒ bù zhīdào qiánmiàn yǒu shénme wēixiǎn, shénme zài děngzhe wǒ.
+
+### English
+I don't know who I am, and I don't know where I am. I only know that I'm a little boy. I don't know what danger lies ahead or what is waiting for me.
+
+### Language to notice
+- 不知道 + question word: 不知道我是谁 / 不知道前面有什么危险.
+- 也 appears before the negative verb phrase: 我也不知道……
+- 只 limits 知道: 我只知道…… = I only know…
+- 在哪儿 asks where someone is; 在这里 says where someone is.
+
+## Theme B — Ability, necessity, advice and prohibition (Part 1)
+
+### Hanzi
+我必须往前跑。我可以跳。  
+我最好别让他们发现。  
+我需要把箱子推到石头下面。
+
+### Pinyin
+Wǒ bìxū wǎng qián pǎo. Wǒ kěyǐ tiào.  
+Wǒ zuìhǎo bié ràng tāmen fāxiàn.  
+Wǒ xūyào bǎ xiāngzi tuī dào shítou xiàmian.
+
+### English
+I must run forward. I can jump. I'd better not let them spot me. I need to push the box underneath the rock.
+
+### Language to notice
+- 可以 = can / be able to; 必须 = must; 需要 = need to.
+- 最好别 + verb = had better not…
+- 把 + object + verb + destination/result: 把箱子推到石头下面.
+- 往前 indicates direction: forward.
+
+## Theme C — Describing actions and movement (Parts 1 and 2)
+
+### Hanzi
+走得很慢，因为我在水里。  
+雨还在下。雨下得很大。  
+我被他抓住了。  
+我被拖走了。
+
+### Pinyin
+Zǒu de hěn màn, yīnwèi wǒ zài shuǐ lǐ.  
+Yǔ hái zài xià. Yǔ xià de hěn dà.  
+Wǒ bèi tā zhuāzhù le.  
+Wǒ bèi tuō zǒu le.
+
+### English
+I'm moving slowly because I'm in the water. It's still raining. It's raining heavily. I was caught by him. I was dragged away.
+
+### Language to notice
+- Verb + 得 + description: 走得很慢; 雨下得很大.
+- 还在 + verb: an action is still continuing.
+- 被 + verb phrase marks a passive event: the subject receives the action.
+- Directional complements such as 走、上来、下去、过去、出来 describe movement and direction.
+
+## Theme D — Sequencing and correcting yourself (Part 5)
+
+### Hanzi
+我要重新爬上那个绳子，然后从这个窗户跳下来。  
+不是推，是拉。  
+我明白了。
+
+### Pinyin
+Wǒ yào chóngxīn pá shàng nà ge shéngzi, ránhòu cóng zhège chuānghu tiào xiàlái.  
+Bú shì tuī, shì lā.  
+Wǒ míngbai le.
+
+### English
+I need to climb that rope again, then jump down from this window. Not push — pull. I understand now.
+
+### Language to notice
+- 重新 = again / anew.
+- 先……然后…… can organise actions in sequence.
+- 从……跳下来 describes movement from a starting point down towards the speaker/reference point.
+- 不是 A，是 B is a concise correction: not A, but B.
+
+## Vocabulary by communicative function
+
+| Hanzi | Pinyin | Meaning (English / French) |
+|---|---|---|
+| 危险 | wēixiǎn | danger / danger |
+| 等着 | děngzhe | wait for / attendre |
+| 必须 | bìxū | must / devoir impérativement |
+| 最好 | zuìhǎo | had better / il vaut mieux |
+| 发现 | fāxiàn | discover, notice / découvrir, remarquer |
+| 推 | tuī | push / pousser |
+| 拉 | lā | pull / tirer |
+| 石头 | shítou | stone, rock / pierre, rocher |
+| 下面 | xiàmian | underneath, below / dessous |
+| 还在 | hái zài | still (doing) / être encore en train de |
+| 抓住 | zhuāzhù | grab, catch / attraper |
+| 拖走 | tuō zǒu | drag away / entraîner |
+| 重新 | chóngxīn | again, anew / de nouveau |
+| 绳子 | shéngzi | rope / corde |
+| 窗户 | chuānghu | window / fenêtre |
+| 明白 | míngbai | understand / comprendre |
+| 方向 | fāngxiàng | direction / direction |
+
+## Reading check
+
+1. In Theme A, what does 只 limit in 我只知道？
+2. Which expresses ability: 可以 or 必须? Which expresses obligation?
+3. In 我最好别让他们发现, what does 别 do?
+4. What does 得 describe in 走得很慢?
+5. What is the difference between 推 and 拉?
+6. In 不是推，是拉, what is the speaker doing linguistically?
+
+**Transcript status:** Source text supplied by the learner; no timestamps included. Do not mark individual lines as verified against the original audio until checked during video playback.
