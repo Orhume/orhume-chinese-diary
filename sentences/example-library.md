@@ -179,3 +179,72 @@ Note: Sentence 28 contains 了 and is included as an example of a completed meal
 - The learner correctly interpreted 我每天用手机打字，也用中文写日记.
 - The learner independently produced 现在我中文写得很好，但我还想进步, correctly using verb + 得 + description.
 - The sentence about expressing all thoughts clearly remains a model, not a learner-produced or mastered sentence; it was explicitly postponed for later review.
+
+
+## 2026-12-11 — INSIDE gameplay listening: Parts 1, 2 and 5
+
+The following examples are taken from vidIQ's AI-generated timestamped analyses. They are listening targets, not a guaranteed verbatim transcript; replay the video before using any line as a quotation.
+
+### Part 1 — selected lines
+
+1. **我不知道我是谁。** — I don't know who I am. (00:01)
+2. **我也不知道我在哪儿。** — I also don't know where I am. (00:02)
+3. **我只知道，我是一个小男孩。** — I only know that I'm a little boy. (00:06–00:09)
+4. **我必须往前跑。** — I must run forward. (00:10)
+5. **我可以跳。** — I can jump. (00:14)
+6. **跳到这个木头上。** — Jump onto this log. (00:24)
+7. **但我最好别让他们发现。** — But I'd better not let them spot me. (01:12)
+8. **他们听见我了。** — They heard me. (01:28)
+9. **你们听错了，这里没有人。** — You heard wrong; there's nobody here. (01:32–01:35)
+10. **把它推到墙下。** — Push it under/to the wall. (02:04; exact spatial meaning needs replay/context)
+11. **因为我在水里。** — Because I'm in the water. (03:36)
+12. **哦，狗来了！** — Oh, the dog is coming! (03:38)
+13. **我可以爬上来。** — I can climb up (toward here). (03:54)
+14. **我试一试这个。** — I'll give this a try. (11:26)
+15. **继续拉。** — Keep pulling. (11:34)
+
+### Part 2 — selected lines
+
+16. **这个木板断了！** — This plank broke! (00:03–00:05)
+17. **你们怎么开始走了？** — How come you started walking? (00:20–00:22)
+18. **我们要和小鸡告别。** — We need to say goodbye to the chicks. (01:02–01:08)
+19. **告别就是说再见。** — To bid farewell is to say goodbye. (01:02–01:08)
+20. **雨还在下。** — It's still raining. (01:34–01:36)
+21. **雨下得很大。** — It's raining heavily. (01:34–01:36)
+22. **这个推车里有很多死猪。** — There are many dead pigs in this cart. (02:10–02:13)
+23. **刚才那个门需要四个人打开。** — That door just now required four people to open. (07:46–07:51)
+24. **我自己就可以打开这个门。** — I can open this door by myself. (07:46–07:51)
+25. **他们排成了一队。** — They formed a line. (08:06–08:08)
+26. **而且我自己不能掉下去。** — And I mustn't fall down myself. (13:08–13:10)
+27. **前面有一只鸟。** — There's a bird ahead. (27:00–27:02)
+28. **我被拖走了！** — I was dragged away! (28:30–28:31; replay to verify)
+
+### Part 5 — selected lines
+
+29. **好，我们现在从潜水艇里出来吧。** — Okay, let's come out of the submarine now. (00:00–00:05)
+30. **我终于上岸了。** — I finally got ashore. (00:10–00:15)
+31. **我再也不想在水里待着了。** — I never want to stay in the water again. (00:10–00:15)
+32. **我们要从这个门里进去。** — We need to go in through this door. (00:30–00:35)
+33. **小心，小心！不要掉下去！** — Careful, careful! Don't fall! (00:36–00:40)
+34. **这个门里有一个人。** — There's a person inside/behind this door. (00:50–00:55)
+35. **朋友，别担心。** — Friend, don't worry. (01:04–01:11)
+36. **什么声音？你听到了吗？** — What sound is that? Did you hear it? (01:30–01:35)
+37. **这是一个电梯。** — This is an elevator. (01:52–01:55)
+38. **我们到最高层。一共有三层。** — Let's go to the top floor. There are three floors in total. (03:34–03:40)
+39. **里面有三个人。** — There are three people inside. (03:54–03:58)
+40. **又是水，我不想跳下去。我不想在水里游泳。** — Water again. I don't want to jump down. I don't want to swim in the water. (07:08–07:15)
+41. **不对，这个是帽子。我掉下来了。** — No, this is a hat. I fell down. (08:46–08:49)
+42. **好，现在我可以推了。哦，不是推，是拉。** — Okay, now I can push. Oh, not push, pull. (10:56–11:00)
+43. **我要重新爬上那个绳子，然后从这个窗户跳下来。** — I need to climb that rope again, then jump down from this window. (11:21–11:26)
+44. **朋友们，你们还活着吗？** — Friends, are you still alive? (16:59–17:03)
+45. **醒一醒。我们要开始工作了。** — Wake up. We need to start working. (18:15–18:25)
+46. **你是睡着了，还是死了？** — Are you asleep, or are you dead? (18:15–18:25)
+47. **一、二、三，扔过去！** — One, two, three, throw it across! (20:56–21:04)
+48. **里面是什么？不是水，是智慧。** — What's inside? Not water, but wisdom. (22:20–22:26)
+49. **挑战是好的。我爱挑战。** — Challenges are good. I love challenges. (25:32–25:46)
+
+### Transcript cautions
+- Part 1 and Part 2 analyses were generated in Traditional Chinese in some lines; this library normalises most examples to Simplified Chinese for consistency with the diary. The videos may display/speak regional variants.
+- Part 5 was returned with romanised Mandarin converted into Hanzi by the analysis. The segmentation of a few lines may be imperfect.
+- One Part 5 line was rendered as 我终于找到你们这里有几个人. Do not memorise it as written; likely separate clauses, but replay is required.
+- Part 2's 被拖走了 and Part 5's grab/cage lines should be replayed to confirm speaker, wording and timing.
