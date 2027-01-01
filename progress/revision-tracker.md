@@ -168,3 +168,18 @@ Resume: **现在我中文写得不错，但是我还是不能清楚地表达自�
 
 ### Next lesson
 Continue with a small grouped lesson on ability, necessity and advice (可以、必须、最好、别), with manageable practice rather than sentence-by-sentence video analysis.
+
+
+## 2026-12-26 — Return-session checkpoint
+
+| Topic | First learned / checkpoint | Status | Evidence / next action |
+|---|---|---|---|
+| Embedded question with 哪儿 | 26 Dec review | Practised in one sentence | Learner correctly wrote 我不知道我在哪儿; vary the subject and context |
+| 只 + 知道 | 26 Dec review | Practised in one sentence | Learner correctly wrote 我只知道; reuse in a new statement |
+| 在 + location | 26 Dec review | Practised in one sentence | Learner correctly wrote 我在这里; practise with other locations |
+| 不能清楚地表达自己的所有想法 | Carried forward from 11 Dec | Unfinished | Reconstruct the sentence; explain 地 versus 得 |
+| 可以、必须、最好、别 | Next planned block | Not yet started | Teach meanings and usage before asking for production |
+| 从头到尾 | Lesson 8 | Needs review | Revisit with examples and comprehension check |
+| 带我分析 | Lesson 8 | Needs review | Contrast with 教我分析 and practise |
+
+**Checkpoint integrity:** the 26 December review did not include new learner answers to the four-part diagnostic. Do not infer success or mark those items mastered.
