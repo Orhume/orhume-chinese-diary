@@ -60,7 +60,7 @@ This is a learning archive, not a product specification.
 The learner successfully added the Pinyin full keyboard and independently wrote **现在我中文写得很好，但我还想进步。** The next checkpoint is the postponed sentence about expressing thoughts clearly, especially 地 versus 得.
 
 
-## Latest listening session — 11 December 2026
+## Latest learning checkpoint — 26 December 2026\n\n- [Return-session checkpoint](journal/2027/2027-01-01-learning-checkpoint.md) — a careful recap of confirmed learner production, unfinished items, and the next lesson block.\n\n## Latest listening session — 11 December 2026
 
 - [INSIDE gameplay listening: Parts 1, 2 and 5](journal/2026/2026-12-11-inside-gameplay-parts-1-2-5.md) — timestamped Mandarin listening targets, game/action vocabulary, directional and result complements, 把, 得, passive 被, and other structures.
 
