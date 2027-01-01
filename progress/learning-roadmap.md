@@ -1,25 +1,30 @@
 # Learning Roadmap
 
-## Method
+## Learning method
 Use an active, cumulative cycle: attempt → correction → explanation → reuse → review. Everyday journaling is the main production activity. Reading, listening, and speaking support it.
 
-## Completed foundation
-- Lesson 1: expressing a learning goal; 通过……来…….
-- Lesson 2: giving reasons with 因为……所以……; short reading passage.
-- Lesson 3: expressing likes and preserving intended cause-and-effect meaning.
-- Lesson 4: talking about speaking ability; 说好中文.
-- Lesson 5: contrast with 虽然……但是……; first encounter with 了.
-- Lesson 6: talking about continued improvement; 还, 提高, 中文水平, 都, 在.
-- Lesson 7 (in progress): everyday time words, daily activities, describing a day, and a first attempt at a daily-life sentence.
+## Learning record so far
+- Lessons 1–6: learning goals, 通过……来……, 因为……所以……, expressing preferences and speaking ability, 虽然……但是……, 还, 提高, 都, and 在.
+- Lesson 7: daily time words, everyday activities, describing a day, and sequencing actions.
+- Lesson 8: detailed sentence analysis, including 学到, 想让, 给, 一下, 等……以后, 把……写出来, 从头到尾, 带我分析, 觉得/认为, and 就是/是. Some items remain for review.
+- 5 December: a diary paragraph about an unusual evening and expressing language-learning goals.
+- 9 December: Chinese phone-interface reading, measure words, and the distinction between 的、得、地.
+- 11 December: everyday actions, sequencing, phone keyboard vocabulary, 打字/写字, and verb + 得 descriptions.
+- 11 December: INSIDE gameplay listening targets, with movement verbs, directional/result complements, 把, 得, and other structures. The AI-derived dialogue lines require audio verification; they are not certified transcripts.
+- 26 December checkpoint: the learner correctly produced **我不知道我在哪儿，我只知道我在这里。**
 
-## Next learning sequence
-1. Consolidate Lesson 7 vocabulary and build a personal diary entry.
-2. Learn sequencing words such as 然后 (then) and 后来 (later), after explicit explanation.
-3. Study past-event narration and the uses of 了 carefully.
-4. Learn clock time, dates, and daily schedule expressions.
-5. Expand food, campus, transport, feelings, and social-life vocabulary.
-6. Add short graded reading and listening/shadowing routines.
-7. Revisit vocabulary and grammar with spaced recall and fresh sentence production.
+## Current checkpoint — 26 December 2026
+The latest confirmed learner production uses:
+- **不知道 + embedded question:** 我不知道我在哪儿。
+- **只知道……:** 我只知道我在这里。
+- **在 + location:** 我在这里。
+
+The next planned block is **可以、必须、最好、别** (ability/permission, necessity, advice, and prohibition). It has not yet been taught.
+
+Also outstanding:
+- Reconstruct **现在我中文写得不错，但是我还是不能清楚地表达自己的所有想法。**
+- Explain **清楚地表达** versus **表达得很清楚**, and **不能** versus **不可以**.
+- Revisit **从头到尾** and **带我分析** from Lesson 8.
 
 ## Teaching rules
 - Explain every new word and grammar structure before asking the learner to use it.
@@ -28,3 +33,5 @@ Use an active, cumulative cycle: attempt → correction → explanation → reus
 - Explain whether a sentence is wrong, merely unnatural, or grammatically correct but means something different.
 - Keep a record of original attempts and corrected forms.
 - Do not advance past an exercise before the learner has had a chance to respond.
+- Manage cognitive load: teach a small amount, vary activities, and pause or switch to light review when tired.
+- For video lessons, retrieve a natural transcript first and verify uncertain wording. Never present AI-reconstructed dialogue as a verified verbatim transcript.
